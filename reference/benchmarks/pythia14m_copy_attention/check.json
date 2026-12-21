@@ -1,0 +1,9 @@
+{
+ "contexts": 54652,
+ "identity_max_logit_error": 4.8160552978515625e-05,
+ "identity_wrong_answers": 0,
+ "self_donor_max_logit_error": 0.0,
+ "missed": 27326,
+ "share_with_both_donors": 0.9290785332650223,
+ "pass": true
+}
