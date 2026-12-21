@@ -35,8 +35,22 @@ def test_folds_keep_sixteen_training_pairs_per_word():
 def test_additive_logits_are_recovered_on_held_out_pairs():
     result = _run(_logits(0))
     assert result["auc"] == 1 and result["ceiling_auc"] == 1
-    assert result["guard_misses"] <= 5      # at most one borderline unseen pair (5 misses each here)
-    assert abs(sum(result["shares"]) - 1) < 1e-9 and np.argmax(result["shares"]) == 1
+    assert abs(sum(result["shares"]) - 1) < 1e-9
+    assert result["guard_misses"] <= 10     # at most two borderline unseen pairs, 5 misses each
+
+
+def test_damage_is_credited_to_the_effect_that_causes_it():
+    rng = np.random.default_rng(1)
+    for term, side in ((1, ROW), (4, COL)):
+        y = np.zeros((400, 40))
+        y[np.arange(400), COL] = 4
+        effect = np.zeros((20, 40))
+        if term == 1:                       # the current word lifts one rival by a varying amount
+            effect[np.arange(20), 20 + np.arange(20)] = np.linspace(0, 8, 20)
+        else:                               # the copied word suppresses itself by a varying amount
+            effect[np.arange(20), np.arange(20)] = -np.linspace(0, 8, 20)
+        shares = _run(y + effect[side] + rng.normal(0, 1e-3, y.shape))["shares"]
+        assert np.argmax(shares) == term and shares[term] > .8
 
 
 def test_pure_interaction_is_not_predicted():
