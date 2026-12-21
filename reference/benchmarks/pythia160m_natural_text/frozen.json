@@ -1,0 +1,81 @@
+{
+ "chosen": {
+  "12352_at_most_5_percent": {
+   "windows": 12352,
+   "target": "at_most_5_percent",
+   "support": 20,
+   "determinism": 0.95,
+   "rules": 844,
+   "validation_coverage": 0.02472130135205408,
+   "validation_disagreement": 0.044042728019720624
+  },
+  "12352_at_most_1_percent": {
+   "windows": 12352,
+   "target": "at_most_1_percent",
+   "support": 50,
+   "determinism": 0.99,
+   "rules": 72,
+   "validation_coverage": 0.005996489859594384,
+   "validation_disagreement": 0.006097560975609756
+  },
+  "37056_at_most_5_percent": {
+   "windows": 37056,
+   "target": "at_most_5_percent",
+   "support": 10,
+   "determinism": 0.95,
+   "rules": 8762,
+   "validation_coverage": 0.033870417316692665,
+   "validation_disagreement": 0.04318100035984167
+  },
+  "37056_at_most_1_percent": {
+   "windows": 37056,
+   "target": "at_most_1_percent",
+   "support": 50,
+   "determinism": 0.99,
+   "rules": 275,
+   "validation_coverage": 0.008157826313052521,
+   "validation_disagreement": 0.006474103585657371
+  },
+  "123520_at_most_5_percent": {
+   "windows": 123520,
+   "target": "at_most_5_percent",
+   "support": 20,
+   "determinism": 0.93,
+   "rules": 16280,
+   "validation_coverage": 0.0500682527301092,
+   "validation_disagreement": 0.04373580006491399
+  },
+  "123520_at_most_1_percent": {
+   "windows": 123520,
+   "target": "at_most_1_percent",
+   "support": 50,
+   "determinism": 0.99,
+   "rules": 1370,
+   "validation_coverage": 0.011960478419136765,
+   "validation_disagreement": 0.004076086956521739
+  }
+ },
+ "sources": {
+  "py/run_natural_text.py": "319964e9f3f8bb2d2f8c089b98f84f2fa4c1d0e46f55f02f7068c4026b98853f",
+  "py/collect_natural_text.py": "03c055941fc6f29d2d4ff965eef2e442e798e414ea29b0cbdc78f08bbae0634c",
+  "py/certificate.py": "3f57efae983ff6d9c7c7e986f96231f54aa62d857263023fe03733bbcc57e842",
+  "dl/natural_text_ngram.dl": "2510ce8998d2f7560f2bf88395227271537837561c861f5d564e07321b06577e",
+  "dl/equiv.dl": "d0b11ff904f80d4454042b8f20ccf2a38083f91479a27d5b8b26d5bbc83d4966",
+  "dl/argmax_adapter.dl": "6e567a93ec5b37bbcd168cc896749481ccea0e47be9661d6a140dff6d03e0698",
+  "docs/natural-text-protocol.md": "9cf78b5b073e90b4654f474eecbd107c30499acb1b992f8b35e73a48bbbe31d5",
+  "models/pythia160m/circuits.dl": "c968cd4272bb7d687308f86c3ad0c5bb1c510c1ad3f977494f4183ecbef345ac"
+ },
+ "data": {
+  "train_tokens.npz": "f95f795335a1aa0562a803191b21450719e179ad2e51a24884ab0d017a19871e",
+  "validation_0000000.npy": "67b967de223fa125174bf5ad32617938a244d692bdbd058d64bc39a11efaab4c",
+  "validation_tokens.npz": "d1a5de4517c69e05001bc2b48906c3a368e8728715eb33dc9739ebffd72557db"
+ },
+ "rules": {
+  "rules_123520_at_most_1_percent.npz": "6cf7f91e7f40ee03edb90cfc3e8d36062b430cb1331775204502766f5ea1db22",
+  "rules_123520_at_most_5_percent.npz": "e9538245aa3866d8bfbe1686409a7f6d2d9888b6f579b108d8c30cc65f513e4e",
+  "rules_12352_at_most_1_percent.npz": "daed64ff0430f023ee3ff46fd0d34596bc0f578739a6dc73d1e32389d0994d2c",
+  "rules_12352_at_most_5_percent.npz": "2e1f6fb1f2746f3e2f355189edd40dd68486bd02ba79541c82f2128b83015bfe",
+  "rules_37056_at_most_1_percent.npz": "9df32827582a4464963497ae7aa78465b93a5f87a204c27638a98cad5f8c8421",
+  "rules_37056_at_most_5_percent.npz": "d1d3d68ab0770739ab5ca77bb7c3af653e86eb27b8fde88e245e8743363cff7b"
+ }
+}
