@@ -4,6 +4,10 @@
 at a queried `.input temp` (T > 0; use the crisp emitter for T=0). Build-time logits from the cached logits (cache-only — no oracle).
 `circuits.symbols.dl` is an uncertified token-string rendering; some idioms may be omitted.
 
+> **Not a description of the model on ordinary text.** On 282,240 unseen wikitext-103 contexts these rules answered 27.4%
+> and disagreed with the model on 71.9% of those answers (`empirical`, 2026-12-21; last 32 tokens supplied, T=1, most likely
+> token). That is outside the 300-window domain below. See [the outcome](../../docs/natural-text-outcome.md).
+
 - domain: 300 decision windows (W=8)
 - tested temperatures: T ∈ {0.7, 0.85, 1.0}, ε = 0.02
 - rules: 299 (no idioms + 299 n-gram, top-K mean 54.2)
