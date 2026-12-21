@@ -1,0 +1,84 @@
+// Run D stage 2: the full-sequence ablation plan.
+//
+// Stage 1 ablated each layer's whole MLP at the answer position. Stage 2 asks
+// whether the layers that matter also matter along the whole sequence.
+//
+// The layer set is the preregistered rule, DERIVED HERE from stage 1's own
+// summary and checked against the proposal: a stage-2 layer that the rule does
+// not select, or a selected layer that is missing, invalidates the plan.
+//
+// Stage 1's plan module is frozen and is not modified or included; this is a
+// second, separately frozen boundary.
+
+.decl row(i:number,cls:number) .input row
+.decl layer(l:number,width:number) .input layer
+.decl neuron(l:number,n:number) .input neuron
+.decl sweep_flip(l:number) .input sweep_flip
+.decl sweep_mean(l:number,m:float) .input sweep_mean
+.decl writeback(l:number) .input writeback
+.decl full_arm(l:number) .input full_arm
+
+// ------------------------------------------------- the registered layer set
+// {sweep layers that flipped a copy answer} ∪ {the single layer with the
+// largest mean |dlogit| over copy rows} ∪ {7, 15, 23}.
+// Ties on the mean go to the lower layer index, so the choice is deterministic.
+.decl max_mean(m:float)
+max_mean(M) :- sweep_mean(_,M), M = max X : { sweep_mean(_,X) }.
+.decl argmax_layer(l:number) .output argmax_layer
+argmax_layer(L) :- sweep_mean(L,M), max_mean(M), L = min L2 : { sweep_mean(L2,M) }.
+.decl registered_layer(l:number)
+registered_layer(L) :- sweep_flip(L).
+registered_layer(L) :- argmax_layer(L).
+registered_layer(L) :- writeback(L).
+
+.decl invalid() .output invalid
+invalid() :- !row(_,_).
+invalid() :- !layer(_,_).
+invalid() :- !neuron(_,_).
+invalid() :- !sweep_flip(_).
+invalid() :- !sweep_mean(_,_).
+invalid() :- !writeback(_).
+invalid() :- !full_arm(_).
+
+// The proposal must be exactly the registered set, no more and no less.
+invalid() :- full_arm(L), !registered_layer(L).
+invalid() :- registered_layer(L), !full_arm(L).
+invalid() :- full_arm(L), !layer(L,_).
+invalid() :- sweep_flip(L), !layer(L,_).
+invalid() :- sweep_mean(L,_), !layer(L,_).
+invalid() :- argmax_layer(L), !layer(L,_).
+invalid() :- argmax_layer(L1), argmax_layer(L2), L1 < L2.
+
+// The patchable coordinate universe must be exactly each layer's neurons.
+.decl n_neurons(l:number,c:number)
+n_neurons(L,C) :- layer(L,_), C = count : { neuron(L,_) }.
+invalid() :- layer(L,W), n_neurons(L,C), C != W.
+.decl lo(l:number,n:number)
+lo(L,N) :- layer(L,_), N = min M : { neuron(L,M) }.
+.decl hi(l:number,n:number)
+hi(L,N) :- layer(L,_), N = max M : { neuron(L,M) }.
+invalid() :- layer(L,W), lo(L,N), N != 0.
+invalid() :- layer(L,W), hi(L,N), N != W-1.
+invalid() :- neuron(L,N), !layer(L,_).
+
+// ------------------------------------------------------------------ the arm
+.decl plan(i:number,arm:symbol,key:number,l:number,mode:symbol,allpos:number) .output plan
+plan(I,"full",L,L,"zero",1) :- row(I,_), full_arm(L).
+.decl req(i:number,arm:symbol,key:number) .output req
+req(I,"full",L) :- row(I,_), full_arm(L).
+.decl req_layer(i:number,arm:symbol,key:number,l:number) .output req_layer
+req_layer(I,"full",L,L) :- row(I,_), full_arm(L).
+
+.decl req_nlayers(i:number,arm:symbol,key:number,n:number)
+req_nlayers(I,A,K,N) :- req(I,A,K), N = count : { req_layer(I,A,K,_) }.
+invalid() :- req(I,A,K), req_nlayers(I,A,K,N), N = 0.
+invalid() :- req(I,"full",K), req_nlayers(I,"full",K,N), N != 1.
+invalid() :- plan(I,A,K,L,_,_), !req(I,A,K).
+invalid() :- req(I,A,K), !plan(I,A,K,_,_,_).
+
+.decl nreq(n:number) .output nreq
+nreq(N) :- N = count : { req(_,_,_) }.
+.decl registered(s:number) .output registered
+registered(N) :- N = count : { registered_layer(_) }.
+.decl certified() .output certified
+certified() :- !invalid().

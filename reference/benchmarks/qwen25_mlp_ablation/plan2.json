@@ -1,0 +1,11420 @@
+{
+  "requests": [
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 0,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 1,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 2,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 3,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 4,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 5,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 6,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 7,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 8,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 9,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 10,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 11,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 12,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 13,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 14,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 15,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 16,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 17,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 18,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 19,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 20,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 21,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 22,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 23,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 24,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 25,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 26,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 27,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 28,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 29,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 30,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 31,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 32,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 33,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 34,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 35,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 36,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 37,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 38,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 39,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 40,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 41,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 42,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 43,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 44,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 45,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 46,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 47,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 48,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 49,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 50,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 51,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 52,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 53,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 54,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 55,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 56,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 57,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 58,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 59,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 60,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 61,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 62,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 63,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 64,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 65,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 66,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 67,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 68,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 69,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 70,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 71,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 72,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 73,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 74,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 75,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 76,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 77,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 78,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 79,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 80,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 81,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 82,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 83,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 84,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 85,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 86,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 87,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 88,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 89,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 90,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 91,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 92,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 93,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 94,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 95,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 96,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 97,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 98,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 99,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 100,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 101,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 102,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 103,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 104,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 105,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 106,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 107,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 108,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 109,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 110,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 111,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 112,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 0,
+      "layers": [
+        0
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 1,
+      "layers": [
+        1
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 7,
+      "layers": [
+        7
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 14,
+      "layers": [
+        14
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 15,
+      "layers": [
+        15
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 16,
+      "layers": [
+        16
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 19,
+      "layers": [
+        19
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 21,
+      "layers": [
+        21
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 22,
+      "layers": [
+        22
+      ],
+      "mode": "zero",
+      "allpos": true
+    },
+    {
+      "i": 113,
+      "arm": "full",
+      "key": 23,
+      "layers": [
+        23
+      ],
+      "mode": "zero",
+      "allpos": true
+    }
+  ],
+  "nrequests": 1140,
+  "stage2_layers": [
+    0,
+    1,
+    7,
+    14,
+    15,
+    16,
+    19,
+    21,
+    22,
+    23
+  ],
+  "argmax_logit_layer": 0,
+  "rule": "{sweep layers that flipped a copy answer} \u222a {the largest mean |dlogit| layer} \u222a {7, 15, 23}",
+  "width": 4864
+}
