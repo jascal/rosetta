@@ -1,0 +1,25 @@
+ngram sup>=1 det>=0                          cov  99.50%  agree  34.85%  wrong 162804 of 249885 rules 4315091
+ngram sup>=3 det>=0.8                        cov  12.15%  agree  82.87%  wrong 5227 of 30522 rules 48638
+ngram sup>=3 det>=1                          cov   4.85%  agree  84.70%  wrong 1863 of 12179 rules 37260
+ngram sup>=5 det>=1                          cov   2.69%  agree  90.50%  wrong 641 of 6748 rules 9978
+ngram sup>=10 det>=0.95                      cov   2.38%  agree  95.54%  wrong 267 of 5980 rules 2420
+ngram sup>=10 det>=1                         cov   1.23%  agree  94.86%  wrong 159 of 3095 rules 1999
+ngram sup>=30 det>=0.99                      cov   0.76%  agree  98.47%  wrong 29 of 1899 rules 211
+ngram sup>=30 det>=1                         cov   0.39%  agree  98.47%  wrong 15 of 983 rules 197
+  10% of train, sup,det (3, 0.8)             cov   8.07%  agree  77.54%  wrong 4555 of 20277 rules 4396
+  10% of train, sup,det (10, 0.95)           cov   1.08%  agree  94.45%  wrong 150 of 2701 rules 163
+  10% of train, sup,det (10, 1)              cov   0.69%  agree  93.98%  wrong 105 of 1745 rules 134
+copy match>=2 sources>=1                     cov   6.52%  agree  55.73%  wrong 7246 of 16369 
+   only where ngram(10,1) abstains           cov   6.42%  agree  55.18%  wrong 7230 of 16131 
+copy match>=3 sources>=1                     cov   2.42%  agree  59.76%  wrong 2443 of 6071 
+   only where ngram(10,1) abstains           cov   2.38%  agree  59.23%  wrong 2437 of 5977 
+copy match>=5 sources>=1                     cov   0.48%  agree  69.58%  wrong 365 of 1200 
+   only where ngram(10,1) abstains           cov   0.47%  agree  69.02%  wrong 365 of 1178 
+copy match>=8 sources>=1                     cov   0.08%  agree  81.44%  wrong 36 of 194 
+   only where ngram(10,1) abstains           cov   0.07%  agree  80.75%  wrong 36 of 187 
+copy match>=3 sources>=2                     cov   0.17%  agree  94.31%  wrong 25 of 439 
+   only where ngram(10,1) abstains           cov   0.17%  agree  94.19%  wrong 25 of 430 
+--- combined: copy(8,1) first, then ngram
+copy(8,1) + ngram(3, 0.8)                    cov  12.22%  agree  82.87%  wrong 5255 of 30681 rules 48638+1
+copy(8,1) + ngram(10, 0.95)                  cov   2.45%  agree  95.13%  wrong 300 of 6164 rules 2420+1
+windows with any copy(8) firing 0.034 share of firings in top 5% windows 1.0
