@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "command": [
+    "souffle",
+    "verify.dl",
+    "-F",
+    "facts",
+    "-D",
+    "outputs",
+    "-I",
+    "."
+  ],
+  "souffle_version": "----------------------------------------------------------------------------\nVersion: 2.5 (2.5)\nWord size: 64 bits\nOptions enabled: ffi openmp ncurses sqlite zlib\n----------------------------------------------------------------------------\nCopyright (c) 2016-25 The Souffle Developers.\nCopyright (c) 2013-16 Oracle and/or its affiliates.\nAll rights reserved.\n============================================================================",
+  "provenance": {
+    "stage": "plan-stage2",
+    "source": "native-trace run D"
+  },
+  "scalars": {},
+  "result": {
+    "certified": true
+  },
+  "sha256": {
+    "circuit.dl": "d626a5494cd62d72ce2c6c7ed4533a896f85fabb7115d2280d42cc9159e89b0d",
+    "facts/full_arm.facts": "7a6340cdbff4f9bc59ae2a00910f14eb9b0b4af354969a230a3f89fcd6d0ec0f",
+    "facts/layer.facts": "9d6992ff6dab720b7071054286cedc81a0bf4b59fe8321138534312a74f9153a",
+    "facts/neuron.facts": "096504a43b770a18052ea5a580d9643d43db29a1857c4bacd882b2f614fc6921",
+    "facts/row.facts": "4c67711932a82d30607b9f479bfbdb4947065ac840da62f17083dc9d8cd30d2a",
+    "facts/sweep_flip.facts": "33e23fd70593fb30d5b2a64161fe39dfcfea97e4527f53af01771c576ecfb7b9",
+    "facts/sweep_mean.facts": "d3cd0e71fa261d9f581c981dc04ac70a72cefc30f43e4784576be03f37156139",
+    "facts/writeback.facts": "a19144d68ab46846a4c1392b6b3a6a71fa29e96acbda638ece2b2d87cf457921",
+    "outputs/certified.csv": "71d200d8ffab1b98ab940769da680c27d48873242f3f141a4910e6e10766e84b",
+    "outputs/invalid.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/nreq.csv": "566147c78d7bfadb53e712b040f09f7a9b1efba0d64b0c13628d03073e2a8e3f",
+    "outputs/plan.csv": "2d51c07106e46f85d0337644605e540a128f411da97f6f4640ac1a8c6057017b",
+    "outputs/registered.csv": "917df3320d778ddbaa5c5c7742bc4046bf803c36ed2b050f30844ed206783469",
+    "outputs/req.csv": "b85ce1e5058abf95984feb3bad6b38fdd3a405426b8cd7d0d3756319b65cbf41",
+    "outputs/req_layer.csv": "21e9255ca32e827e79e3de243775b78e34a14cb73a6f188687ccbf6c71ef8588",
+    "stderr.txt": "b360ec059e2770715bc3a51f9befa33b3a2dfbe2b62c23cb31f06f09136eba42",
+    "verify.dl": "d626a5494cd62d72ce2c6c7ed4533a896f85fabb7115d2280d42cc9159e89b0d"
+  }
+}
