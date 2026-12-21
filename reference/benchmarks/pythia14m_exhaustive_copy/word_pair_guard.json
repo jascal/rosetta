@@ -1,0 +1,159 @@
+{
+ "contexts": 4320000,
+ "copy_matches": 4140298,
+ "max_coverage_by_slots": {
+  "0": 960000,
+  "1": 3035752,
+  "2": 3952058
+ },
+ "shuffled_misses_max_coverage": {
+  "0": 960000,
+  "1": 1599863,
+  "2": 2056963
+ },
+ "learned_on_part": [
+  {
+   "share_seen": 0.1,
+   "slots": 1,
+   "unseen_fires": 2969701,
+   "unseen_contexts": 3888891,
+   "unseen_errors": 547,
+   "copy_errors_unseen": 161384
+  },
+  {
+   "share_seen": 0.1,
+   "slots": 2,
+   "unseen_fires": 3679417,
+   "unseen_contexts": 3888891,
+   "unseen_errors": 22562,
+   "copy_errors_unseen": 161384
+  },
+  {
+   "share_seen": 0.25,
+   "slots": 1,
+   "unseen_fires": 2361955,
+   "unseen_contexts": 3233385,
+   "unseen_errors": 127,
+   "copy_errors_unseen": 134495
+  },
+  {
+   "share_seen": 0.25,
+   "slots": 2,
+   "unseen_fires": 3020920,
+   "unseen_contexts": 3233385,
+   "unseen_errors": 9109,
+   "copy_errors_unseen": 134495
+  },
+  {
+   "share_seen": 0.5,
+   "slots": 1,
+   "unseen_fires": 1558973,
+   "unseen_contexts": 2167749,
+   "unseen_errors": 23,
+   "copy_errors_unseen": 90438
+  },
+  {
+   "share_seen": 0.5,
+   "slots": 2,
+   "unseen_fires": 2007390,
+   "unseen_contexts": 2167749,
+   "unseen_errors": 3344,
+   "copy_errors_unseen": 90438
+  },
+  {
+   "share_seen": 0.75,
+   "slots": 1,
+   "unseen_fires": 770523,
+   "unseen_contexts": 1081404,
+   "unseen_errors": 12,
+   "copy_errors_unseen": 44968
+  },
+  {
+   "share_seen": 0.75,
+   "slots": 2,
+   "unseen_fires": 993877,
+   "unseen_contexts": 1081404,
+   "unseen_errors": 1106,
+   "copy_errors_unseen": 44968
+  },
+  {
+   "share_seen": 0.9,
+   "slots": 1,
+   "unseen_fires": 305642,
+   "unseen_contexts": 434592,
+   "unseen_errors": 5,
+   "copy_errors_unseen": 18142
+  },
+  {
+   "share_seen": 0.9,
+   "slots": 2,
+   "unseen_fires": 398341,
+   "unseen_contexts": 434592,
+   "unseen_errors": 395,
+   "copy_errors_unseen": 18142
+  }
+ ],
+ "rules": 3614,
+ "curve": [
+  [
+   1,
+   640000
+  ],
+  [
+   2,
+   960000
+  ],
+  [
+   5,
+   1096000
+  ],
+  [
+   10,
+   1296000
+  ],
+  [
+   20,
+   1656000
+  ],
+  [
+   50,
+   2472000
+  ],
+  [
+   100,
+   3014800
+  ],
+  [
+   200,
+   3219200
+  ],
+  [
+   500,
+   3565133
+  ],
+  [
+   1000,
+   3779851
+  ],
+  [
+   2000,
+   3924557
+  ],
+  [
+   3000,
+   3949838
+  ],
+  [
+   3614,
+   3952058
+  ]
+ ],
+ "rules_for_share": {
+  "0.5": 37,
+  "0.6": 55,
+  "0.7": 104,
+  "0.8": 373,
+  "0.85": 730,
+  "0.9": 1497
+ }
+}

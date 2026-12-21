@@ -30,15 +30,46 @@ Over last positions 5 to 31 (4,320,000 contexts), copying matches the host on 4,
 - Accuracy rises with repetition but levels off when copying the colour word: 82.4% in block 2 and 98.2% in block 7.
 - The misses did not compress. Exact exception rules keyed on slot words need about one rule per 1 to 2 misses from
   block 3 onwards. That is a fact about this rule language, not a proof that no short description exists.
-- Abstaining on listed words or word pairs would leave zero-error copying on 3,035,752 contexts (70.3%, one-slot guards)
-  or 3,952,058 (91.5%, up to two slots). These guards are read off the answers and are **not** certified.
+
+## Word-pair guard
+
+A rule names a template phase, a range of blocks and the words in at most two slots; copying is allowed there.
+
+**`proved`:** 3,614 such rules copy without a mismatch on **3,952,058 of 4,320,000 contexts (91.5%)**. The certificate is
+one clean `dl/equiv.dl` run over the firing domain at each of the 26 lengths where the guard fires. It never fires at last
+positions 0 to 5. A control with one bad rule added was rejected with 2,798 mismatches. Rules only ever add firings, so any
+shorter prefix of the list is also mismatch-free. Prediction uses token facts and the rule table only.
+
+| Rules kept (greedy order) | Coverage |
+|---:|---:|
+| 2 | 22.2% |
+| 104 | 70% |
+| 373 | 80% |
+| 1,497 | 90% |
+| 3,614 (all) | 91.5% |
+
+91.5% is the most any error-free guard of this form can reach here. The greedy order is not proved to be the smallest.
+
+**Is it structure or a table?** (`empirical`)
+
+- Shuffling the same misses across sequences cuts the reachable coverage from 91.5% to 47.6% (two slots) and from 70.3%
+  to 37.0% (one slot). So the misses do cluster by word.
+- Guards learned on a random 10% of sequences, tested on the unseen 90%: single-word guards make 547 errors in 2,969,701
+  firings (0.018%), and word-pair guards 22,562 in 3,679,417 (0.61%). Plain copying misses 4.15% there.
+- So single-word structure carries over almost perfectly, though not at zero error, and word pairs carry over less well.
+  The rules are still read off the host's answers: they say **where** it copies, not **why** some words break copying.
 
 ## Reproduce
 
 ```bash
 python py/sweep_exhaustive_copy.py host.npz ../student-lab/lm/fdom_C_len32.pt   # GPU, about 1 minute
 python py/certify_exhaustive_copy.py reference/benchmarks/pythia14m_exhaustive_copy/host.npz 1 15 EVIDENCE_DIR
+python py/select_exhaustive_copy_guard.py reference/benchmarks/pythia14m_exhaustive_copy/host.npz OUT_DIR
+python py/certify_exhaustive_copy_guard.py reference/benchmarks/pythia14m_exhaustive_copy/host.npz \
+    reference/benchmarks/pythia14m_exhaustive_copy/word_pair_guard.facts 26 EVIDENCE_DIR
 ```
 
-[Verdicts and evidence hashes](../reference/benchmarks/pythia14m_exhaustive_copy/certificates.json). The evidence itself is
+Verdicts and evidence hashes: [separator rules](../reference/benchmarks/pythia14m_exhaustive_copy/certificates.json),
+[word-pair guard](../reference/benchmarks/pythia14m_exhaustive_copy/word_pair_certificates.json), with the
+[selection report](../reference/benchmarks/pythia14m_exhaustive_copy/word_pair_guard.json). The separator evidence itself is
 2.5 GB of token facts, so it is regenerated from the stored host answers, not retained.
