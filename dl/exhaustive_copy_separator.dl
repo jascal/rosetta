@@ -1,0 +1,15 @@
+// Copy from a long repeated suffix, only where the separator is the current token or the copied token.
+// Token facts only. The two rules differ in which side of the separator they sit on; `rule(r)` selects them.
+//   rule 1: current token is the separator, suffix match >= 11.
+//   rule 2: copied token is the separator, suffix match >= 10.
+.decl copy_length(k:number)
+#include "copy_core.dl"
+.decl rule(r:number)
+.input rule
+.decl separator(t:number)
+.input separator
+copy_length(10).
+copy_length(11).
+.decl cdecide(inst:number, out:number)
+cdecide(I,T) :- rule(1), copy_prediction(11,I,T), copy_last(I,P), tok(I,P,B), separator(B).
+cdecide(I,T) :- rule(2), copy_prediction(10,I,T), separator(T).
