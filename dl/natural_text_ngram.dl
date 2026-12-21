@@ -1,0 +1,24 @@
+// Longest matching suffix of 1 to 5 tokens decides; no match means abstain. Token facts and rule tables only.
+.decl rule1(a:number, out:number)
+.input rule1
+.decl rule2(a:number, b:number, out:number)
+.input rule2
+.decl rule3(a:number, b:number, c:number, out:number)
+.input rule3
+.decl rule4(a:number, b:number, c:number, d:number, out:number)
+.input rule4
+.decl rule5(a:number, b:number, c:number, d:number, e:number, out:number)
+.input rule5
+.decl last(i:number, p:number)
+last(I,P) :- tok(I,_,_), P = max Q : { tok(I,Q,_) }.
+.decl hit(k:number, i:number, out:number)
+hit(1,I,T) :- last(I,P), tok(I,P,A), rule1(A,T).
+hit(2,I,T) :- last(I,P), tok(I,P-1,A), tok(I,P,B), rule2(A,B,T).
+hit(3,I,T) :- last(I,P), tok(I,P-2,A), tok(I,P-1,B), tok(I,P,C), rule3(A,B,C,T).
+hit(4,I,T) :- last(I,P), tok(I,P-3,A), tok(I,P-2,B), tok(I,P-1,C), tok(I,P,D), rule4(A,B,C,D,T).
+hit(5,I,T) :- last(I,P), tok(I,P-4,A), tok(I,P-3,B), tok(I,P-2,C), tok(I,P-1,D), tok(I,P,E), rule5(A,B,C,D,E,T).
+.decl longer(k:number, i:number)
+longer(K-1,I) :- hit(K,I,_).
+longer(K-1,I) :- longer(K,I), K > 0.
+.decl cdecide(inst:number, out:number)
+cdecide(I,T) :- hit(K,I,T), !longer(K,I).
