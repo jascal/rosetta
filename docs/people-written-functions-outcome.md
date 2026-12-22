@@ -49,3 +49,24 @@ The 11 misses:
 | replace by a value computed from two summaries | largest and smallest replaced by their difference |
 
 The model that did not learn its function stays in the count: the protocol has no exclusion for it.
+
+## Round 3: dependent steps and computed places. Success, 31 of 32 (97%)
+
+[Criteria and method](people-written-functions-round3-prereg.md), frozen in `acc506f`. Needed: 70% overall, and 70% among functions not known before.
+
+| | left out | remaining | recovered |
+|---|---|---|---|
+| all models | 8 | 32 | 31 (97%) |
+| not known before | 7 | 30 | 29 (97%) |
+| known before | 1 | 2 | 2 |
+| random-weight controls | 0 | 30 | 0 |
+
+The prediction was 68% to 88%, so this is better than expected. All 40 models had learned their functions. The one miss: "use 0s to delimit sublists; concatenate
+reverse of each sublist".
+
+The run was stopped once by the operating system, short of memory because of another program, after training and before anything had been judged; it was resumed unchanged.
+
+## Declared before opening batch 4: a repeat, outside the verdict
+
+The verdict is settled. Because it came at the third attempt, the same frozen method (`acc506f`) is also run once on batch 4: 40 models, no new controls. Its result is
+reported here whatever it is, and does not change the verdict.

@@ -1,6 +1,6 @@
 # Functions written by people, round 3 criteria: dependent steps and computed places
 
-Written 2026-12-22, before batch 3 was opened. Finish line and exclusions: [the protocol](people-written-functions-protocol.md). **Not run yet.**
+Written 2026-12-22, before batch 3 was opened. Finish line and exclusions: [the protocol](people-written-functions-protocol.md). **Result: [success, 31 of 32](people-written-functions-outcome.md#round-3-dependent-steps-and-computed-places-success-31-of-32-97).**
 
 **Diagnosis.** Of round 2's 11 misses, 10 were functions the language could not say; the eleventh model had not learned its function. Everything the language could say, and the model had learned,
 was found. So this round widens the language (`py/list_programs.py`) and leaves the search order mostly alone.
