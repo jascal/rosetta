@@ -1,0 +1,97 @@
+.decl query(i:number, p:number)
+.input query
+.decl cdecide(inst:number, out:number)
+// different tokens in all
+.decl f0(i:number, v:number)
+.decl g0(i:number, p:number, t:number)
+g0(I,P,T) :- query(I,P), tok(I,_,T).
+f0(I,N) :- query(I,P), N = count : { g0(I,P,_) }.
+// positions equal to their mirror
+.decl f1(i:number, v:number)
+f1(I,N) :- query(I,P), N = count : { tok(I,R,T), tok(I,8-R,T) }.
+// largest in all
+.decl f2(i:number, v:number)
+f2(I,V) :- query(I,P), V = max T : { tok(I,R,T) }.
+.decl table(v0:number, v1:number, v2:number, out:number)
+table(1,9,4,1).
+table(1,9,7,1).
+table(2,1,5,1).
+table(2,3,1,0).
+table(2,3,2,1).
+table(2,3,5,1).
+table(2,5,1,0).
+table(2,7,1,0).
+table(2,9,3,0).
+table(2,9,4,0).
+table(2,9,8,1).
+table(2,9,9,1).
+table(3,1,4,0).
+table(3,1,6,0).
+table(3,1,7,0).
+table(3,3,4,0).
+table(3,5,2,0).
+table(3,5,5,0).
+table(3,7,4,0).
+table(3,7,6,0).
+table(3,7,7,0).
+table(3,7,8,1).
+table(3,7,10,0).
+table(3,9,4,0).
+table(3,9,6,0).
+table(4,1,3,1).
+table(4,1,5,0).
+table(4,1,7,0).
+table(4,3,6,0).
+table(4,3,7,0).
+table(4,5,5,0).
+table(4,5,6,0).
+table(4,5,7,0).
+table(4,5,10,0).
+table(4,7,6,0).
+table(4,7,9,1).
+table(4,7,10,0).
+table(4,9,3,0).
+table(4,9,4,0).
+table(4,9,6,0).
+table(4,9,7,0).
+table(5,1,4,0).
+table(5,1,5,0).
+table(5,1,7,0).
+table(5,3,6,0).
+table(5,3,7,0).
+table(5,3,10,0).
+table(5,5,7,0).
+table(5,5,8,0).
+table(5,7,6,0).
+table(5,7,9,0).
+table(5,7,10,0).
+table(5,9,5,0).
+table(5,9,6,0).
+table(5,9,7,0).
+table(5,9,8,0).
+table(5,9,10,0).
+table(6,1,6,0).
+table(6,1,7,0).
+table(6,3,5,0).
+table(6,3,6,0).
+table(6,3,7,0).
+table(6,3,8,0).
+table(6,5,8,0).
+table(6,5,10,0).
+table(7,1,6,0).
+table(7,1,7,0).
+table(7,1,8,0).
+table(7,1,10,0).
+table(7,3,6,0).
+table(7,3,7,0).
+table(7,3,8,0).
+table(7,3,10,0).
+table(7,5,10,0).
+table(8,1,8,0).
+table(8,1,9,0).
+table(8,1,10,0).
+table(8,3,9,0).
+table(8,3,10,0).
+table(9,1,9,0).
+table(9,1,10,0).
+cdecide(I,T) :- f0(I,V0), f1(I,V1), f2(I,V2), table(V0,V1,V2,T).
