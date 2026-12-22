@@ -93,7 +93,7 @@ def unlisted(s):
         yield t, g
 
 
-def search_rich_first(x, y, best, some):
+def search_rich_first(x, y, best, some, unlisted=unlisted, repairs=None):
     """One unlisted step, then nothing, a value table, or a listed step."""
     xm, ym = x[some[:32]], y[some[:32]]                                    # 32 sequences: millions of results must fit in memory
     seen, ends, names, exact, tabled = torch.zeros(0, dtype=torch.long, device=D), [0], [], [], []
@@ -102,6 +102,8 @@ def search_rich_first(x, y, best, some):
     parts.feed(old.steps(xm[None])[0], lambda i: ("step", old.STEPS[i]))
     for t, name in unlisted(xm):
         parts.feed(t, name)
+        if repairs is not None:
+            repairs.feed(t, name)
         for part in range(0, len(t), 250000):
             u = t[part:part + 250000]
             k, seen = old.unique(u, seen)
@@ -124,6 +126,8 @@ def search_rich_first(x, y, best, some):
     for _, _, name, i in exact:
         best.offer([name(i)])
     for e in parts.joined(check=(x[:500], y[:500])):
+        best.offer([("expression", e)])
+    for e in [] if repairs is None else repairs.joined(check=(x[:500], y[:500])):
         best.offer([("expression", e)])
     for _, _, name, i in tabled:
         best.offer_with_table([name(i)])
@@ -154,7 +158,7 @@ def search_rich_first(x, y, best, some):
             best.offer([named(c // SIZE), old.move_name(c % SIZE)])
 
 
-def search_rich_last(x, y, best, some, host):
+def search_rich_last(x, y, best, some, host, unlisted=unlisted):
     """A listed step, then one unlisted step."""
     xm, ym = x[some], y[some]
     _, seen = old.unique(xm[None], torch.zeros(0, dtype=torch.long, device=D))
@@ -204,7 +208,7 @@ def learn(x, y, host):
     return best.chain, best.agree, False, tried
 
 
-def study(path, pool):
+def study(path, pool, learn=learn):
     begun = time.time()
     z = np.load(path)
     x, y = (torch.from_numpy(z[k]).to(D) for k in ("x", "answer"))
@@ -235,12 +239,12 @@ def label(path):
     return Path(path).parent.name if Path(path).stem == "host0" else Path(path).stem
 
 
-def main():
+def main(learn=learn):
     out, results = Path(sys.argv[1]), {}
     torch.cuda.set_per_process_memory_fraction(.46)                         # two searches share one card
     with ProcessPoolExecutor(min(5, os.cpu_count() or 1)) as pool, torch.no_grad():
         for path in sys.argv[2:]:
-            r = results[label(path)] = study(path, pool)
+            r = results[label(path)] = study(path, pool, learn)
             shown = " > ".join("table" if k == "table" else str(s) for k, s in r.get("chain", []))
             print(label(path), r["verdict"], *(f"{k}={r[k]:.5g}" for k in ("clauses", "error", "search_seconds", "first_steps_tried") if r.get(k) is not None), r.get("why", ""), shown, flush=True)
             out.write_text(json.dumps(results, indent=1) + "\n")

@@ -8,6 +8,8 @@ An expression gives an integer at every place:
   ("map", table, a)                       a value replaced through a table of (from, to) pairs
   ("pick", places, a)                     the parts a[i] at the places with places[p] = i
   ("moved", places)                       the sorted values in a fixed rearrangement
+  ("then", e, f)                          f read on the digits that e gives
+  ("outer", e)                            inside such an f: e read on the sequence before that step
   ("fold", way, start, test, then, else[, input])  a running value B carried along the sequence, updated from the own (or input) value C and its neighbour L
   ("agg", kind, window, q, rel, k, v, d)  over the places R of a window where k(R) rel q(here): a summary of v(R), or d if there are none
 As a step, an expression answers with its value modulo 10.
@@ -112,6 +114,10 @@ def evaluate(e, s, memo=None):
             r = t[(go(e[2]) % V).long()]
         elif kind == "pick":
             r = torch.stack([go(q) for q in e[2]])[torch.tensor(e[1], device=D), :, P].T
+        elif kind == "then":
+            r = evaluate(e[2], digits(go(e[1])), {"outer": (s, memo)})
+        elif kind == "outer":
+            r = evaluate(e[1], *memo["outer"])
         elif kind == "own":
             r = s.int()
         elif kind == "place":
@@ -145,18 +151,28 @@ def rules(e, a, b):
     """Clauses for stream b from stream a: one relation per distinct part of the expression."""
     out, names = [], {}
 
-    def node(x):
+    def node(x, bases=(a,)):
+        a = bases[-1]                                                       # what is read; earlier entries are the sequences before
         if x == OWN:
             return a
-        if x in names:
-            return names[x]
+        if x[0] == "outer":
+            return visit(x[1], bases[:-1])
+        if (x, bases) in names:
+            return names[x, bases]
         kind = x[0]
+        node = lambda y: visit(y, bases)
+        if kind == "then":
+            up = node(x[1])
+            c = names[x, bases, "digits"] = f"d{len(names)}{b}"
+            out.append(f"{c}(I,P,V) :- {up}(I,P,X), V=((X%10)+10)%10.")
+            names[x, bases] = visit(x[2], (*bases, c))
+            return names[x, bases]
         if kind == "moved":
             up = node(SORTED[0])
         if kind == "pick":
             pieces = [node(y) for y in x[2]]
         parts = [node(y) for y in x[2 if kind == "map" else 1:] if isinstance(y, tuple)] if kind in ("bin", "if", "agg", "fold", "map") else []
-        n = names[x] = f"e{len(names)}{b}"
+        n = names[x, bases] = f"e{len(names)}{b}"
         head, here = f"{n}(I,P,V) :- ", f"{a}(I,P,_)"
         if kind == "map":
             out.extend([f"t{n}({k},{v})." for k, v in x[1]] + [f"{head}{parts[0]}(I,P,W), t{n}(((W%10)+10)%10,V)."])
@@ -220,6 +236,7 @@ def rules(e, a, b):
                 out.append(f"{head}{d}(I,P,V), !g{n}(I,P,_).")
         return n
 
+    visit = node
     top = node(e)
     return out + [f"{b}(I,P,V) :- {top}(I,P,X), V=((X%10)+10)%10."]
 
