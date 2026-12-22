@@ -71,8 +71,7 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | A general method | one approach passes fixed criteria on two tasks that are not copying |
 | Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
 
-**Suggested next step:** that last row. With a known algorithm, a failure can be traced to the method rather than to the model
+**Next step:** that last row. With a known algorithm, a failure can be traced to the method rather than to the model
 having no short description. The `equivalent-student` study and threx are starting points. No plan or criteria exist yet.
 
-**This differs from the recorded plan.** Qwen3.5-4B was named as the [next model target](qwen35-4b-migration.md). The suggestion
-above would put that on hold. Which one to follow is undecided.
+**Decided on 2026-12-21:** this comes first, and the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md) is on hold.
