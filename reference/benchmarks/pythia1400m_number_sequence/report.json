@@ -1,0 +1,585 @@
+{
+ "verdict": "mixed",
+ "left_out_share": 0.859666567233436,
+ "counts": {
+  "deciding": {
+   "ndomain": 4234,
+   "nmiss": 59,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  "step 1, confident": {
+   "ndomain": 1657,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  "all, step 1 excluded": {
+   "ndomain": 30171,
+   "nmiss": 16596,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  "top probability >= 0.7, step 1 excluded": {
+   "ndomain": 1816,
+   "nmiss": 5,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  "top probability >= 0.9, step 1 excluded": {
+   "ndomain": 138,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  }
+ },
+ "by_step": {
+  "-10": {
+   "contexts": 1524,
+   "confident": 138,
+   "mismatches": 1
+  },
+  "-9": {
+   "contexts": 1539,
+   "confident": 0,
+   "mismatches": 0
+  },
+  "-8": {
+   "contexts": 1554,
+   "confident": 15,
+   "mismatches": 5
+  },
+  "-7": {
+   "contexts": 1569,
+   "confident": 0,
+   "mismatches": 0
+  },
+  "-6": {
+   "contexts": 1584,
+   "confident": 20,
+   "mismatches": 1
+  },
+  "-5": {
+   "contexts": 1599,
+   "confident": 125,
+   "mismatches": 0
+  },
+  "-4": {
+   "contexts": 1614,
+   "confident": 91,
+   "mismatches": 19
+  },
+  "-3": {
+   "contexts": 1629,
+   "confident": 23,
+   "mismatches": 3
+  },
+  "-2": {
+   "contexts": 1644,
+   "confident": 696,
+   "mismatches": 1
+  },
+  "-1": {
+   "contexts": 1659,
+   "confident": 1531,
+   "mismatches": 0
+  },
+  "2": {
+   "contexts": 1644,
+   "confident": 924,
+   "mismatches": 20
+  },
+  "3": {
+   "contexts": 1629,
+   "confident": 55,
+   "mismatches": 1
+  },
+  "4": {
+   "contexts": 1614,
+   "confident": 155,
+   "mismatches": 8
+  },
+  "5": {
+   "contexts": 1599,
+   "confident": 186,
+   "mismatches": 0
+  },
+  "6": {
+   "contexts": 1584,
+   "confident": 48,
+   "mismatches": 0
+  },
+  "7": {
+   "contexts": 1569,
+   "confident": 5,
+   "mismatches": 0
+  },
+  "8": {
+   "contexts": 1554,
+   "confident": 23,
+   "mismatches": 0
+  },
+  "9": {
+   "contexts": 1539,
+   "confident": 4,
+   "mismatches": 0
+  },
+  "10": {
+   "contexts": 1524,
+   "confident": 195,
+   "mismatches": 0
+  }
+ },
+ "by_terms": {
+  "4": {
+   "contexts": 10166,
+   "confident": 887,
+   "mismatches": 17
+  },
+  "5": {
+   "contexts": 10057,
+   "confident": 1441,
+   "mismatches": 15
+  },
+  "6": {
+   "contexts": 9948,
+   "confident": 1906,
+   "mismatches": 27
+  }
+ },
+ "comparisons_mismatches_on_deciding": {
+  "last + 1": 4213,
+  "repeat last": 4234,
+  "lookup": {
+   "scored": 2121,
+   "answered": 1606,
+   "mismatches": 22
+  }
+ },
+ "answers_not_a_number_on_deciding": 0,
+ "mismatch_examples": [
+  {
+   "terms": 4,
+   "step": -4,
+   "start": 115,
+   "said": 101,
+   "prob": 0.598
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 227,
+   "said": 234,
+   "prob": 0.567
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 366,
+   "said": 373,
+   "prob": 0.501
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 381,
+   "said": 388,
+   "prob": 0.524
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 399,
+   "said": 406,
+   "prob": 0.538
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 405,
+   "said": 412,
+   "prob": 0.541
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 429,
+   "said": 436,
+   "prob": 0.566
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 477,
+   "said": 484,
+   "prob": 0.528
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 479,
+   "said": 486,
+   "prob": 0.619
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 481,
+   "said": 488,
+   "prob": 0.689
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 483,
+   "said": 490,
+   "prob": 0.608
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 489,
+   "said": 496,
+   "prob": 0.651
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 527,
+   "said": 534,
+   "prob": 0.527
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 545,
+   "said": 552,
+   "prob": 0.55
+  },
+  {
+   "terms": 4,
+   "step": 2,
+   "start": 549,
+   "said": 556,
+   "prob": 0.558
+  },
+  {
+   "terms": 4,
+   "step": 3,
+   "start": 509,
+   "said": 519,
+   "prob": 0.503
+  },
+  {
+   "terms": 4,
+   "step": 4,
+   "start": 506,
+   "said": 520,
+   "prob": 0.504
+  },
+  {
+   "terms": 5,
+   "step": -10,
+   "start": 50,
+   "said": 5,
+   "prob": 0.541
+  },
+  {
+   "terms": 5,
+   "step": -8,
+   "start": 40,
+   "said": 4,
+   "prob": 0.777
+  },
+  {
+   "terms": 5,
+   "step": -8,
+   "start": 232,
+   "said": 196,
+   "prob": 0.506
+  },
+  {
+   "terms": 5,
+   "step": -4,
+   "start": 20,
+   "said": 2,
+   "prob": 0.635
+  },
+  {
+   "terms": 5,
+   "step": -4,
+   "start": 119,
+   "said": 101,
+   "prob": 0.709
+  },
+  {
+   "terms": 5,
+   "step": -4,
+   "start": 311,
+   "said": 293,
+   "prob": 0.586
+  },
+  {
+   "terms": 5,
+   "step": -4,
+   "start": 410,
+   "said": 392,
+   "prob": 0.577
+  },
+  {
+   "terms": 5,
+   "step": -4,
+   "start": 515,
+   "said": 497,
+   "prob": 0.531
+  },
+  {
+   "terms": 5,
+   "step": -3,
+   "start": 320,
+   "said": 306,
+   "prob": 0.589
+  },
+  {
+   "terms": 5,
+   "step": -2,
+   "start": 291,
+   "said": 282,
+   "prob": 0.513
+  },
+  {
+   "terms": 5,
+   "step": 2,
+   "start": 397,
+   "said": 406,
+   "prob": 0.507
+  },
+  {
+   "terms": 5,
+   "step": 2,
+   "start": 477,
+   "said": 486,
+   "prob": 0.57
+  },
+  {
+   "terms": 5,
+   "step": 2,
+   "start": 479,
+   "said": 488,
+   "prob": 0.684
+  },
+  {
+   "terms": 5,
+   "step": 2,
+   "start": 481,
+   "said": 490,
+   "prob": 0.608
+  },
+  {
+   "terms": 5,
+   "step": 4,
+   "start": 502,
+   "said": 520,
+   "prob": 0.511
+  },
+  {
+   "terms": 6,
+   "step": -8,
+   "start": 48,
+   "said": 4,
+   "prob": 0.804
+  },
+  {
+   "terms": 6,
+   "step": -8,
+   "start": 148,
+   "said": 104,
+   "prob": 0.591
+  },
+  {
+   "terms": 6,
+   "step": -8,
+   "start": 240,
+   "said": 196,
+   "prob": 0.558
+  },
+  {
+   "terms": 6,
+   "step": -6,
+   "start": 133,
+   "said": 101,
+   "prob": 0.5
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 24,
+   "said": 2,
+   "prob": 0.576
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 25,
+   "said": 3,
+   "prob": 0.562
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 35,
+   "said": 13,
+   "prob": 0.527
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 50,
+   "said": 28,
+   "prob": 0.52
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 99,
+   "said": 77,
+   "prob": 0.571
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 123,
+   "said": 101,
+   "prob": 0.744
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 218,
+   "said": 196,
+   "prob": 0.642
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 305,
+   "said": 283,
+   "prob": 0.535
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 314,
+   "said": 292,
+   "prob": 0.512
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 315,
+   "said": 293,
+   "prob": 0.591
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 395,
+   "said": 373,
+   "prob": 0.557
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 414,
+   "said": 392,
+   "prob": 0.715
+  },
+  {
+   "terms": 6,
+   "step": -4,
+   "start": 513,
+   "said": 491,
+   "prob": 0.516
+  },
+  {
+   "terms": 6,
+   "step": -3,
+   "start": 311,
+   "said": 294,
+   "prob": 0.585
+  },
+  {
+   "terms": 6,
+   "step": -3,
+   "start": 323,
+   "said": 306,
+   "prob": 0.645
+  },
+  {
+   "terms": 6,
+   "step": 2,
+   "start": 477,
+   "said": 488,
+   "prob": 0.673
+  },
+  {
+   "terms": 6,
+   "step": 2,
+   "start": 479,
+   "said": 490,
+   "prob": 0.546
+  },
+  {
+   "terms": 6,
+   "step": 4,
+   "start": 87,
+   "said": 109,
+   "prob": 0.515
+  },
+  {
+   "terms": 6,
+   "step": 4,
+   "start": 91,
+   "said": 113,
+   "prob": 0.587
+  },
+  {
+   "terms": 6,
+   "step": 4,
+   "start": 99,
+   "said": 121,
+   "prob": 0.506
+  },
+  {
+   "terms": 6,
+   "step": 4,
+   "start": 241,
+   "said": 263,
+   "prob": 0.536
+  },
+  {
+   "terms": 6,
+   "step": 4,
+   "start": 407,
+   "said": 429,
+   "prob": 0.519
+  },
+  {
+   "terms": 6,
+   "step": 4,
+   "start": 466,
+   "said": 488,
+   "prob": 0.512
+  }
+ ]
+}

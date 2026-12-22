@@ -1,0 +1,815 @@
+{
+ "totals": {
+  "0.0": {
+   "ndomain": 4320000,
+   "nmiss": 179702,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0
+  },
+  "0.5": {
+   "ndomain": 2628204,
+   "nmiss": 143,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0
+  },
+  "0.7": {
+   "ndomain": 1777244,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0
+  }
+ },
+ "corrupted_control": {
+  "ndomain": 1000,
+  "nmiss": 1,
+  "nuncov": 0,
+  "nmissing": 0,
+  "ninvalid": 0,
+  "certified": false
+ },
+ "checks": [
+  {
+   "last_position": 5,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 112103,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 6,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 28150,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 7,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 4375,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 8,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 7740,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 9,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 3,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 10,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 3,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 11,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 6002,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 12,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 1559,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 13,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 1815,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 14,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 15,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 16,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 3529,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 17,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 989,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 18,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 1272,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 19,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 20,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 21,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 2887,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 22,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 678,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 23,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 1154,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 24,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 1,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 25,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 26,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 2798,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 27,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 575,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 28,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 1162,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 29,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 1,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 30,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 31,
+   "cutoff": 0.0,
+   "ndomain": 160000,
+   "nmiss": 2906,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 6,
+   "cutoff": 0.5,
+   "ndomain": 1491,
+   "nmiss": 2,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 7,
+   "cutoff": 0.5,
+   "ndomain": 56278,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 8,
+   "cutoff": 0.5,
+   "ndomain": 37630,
+   "nmiss": 2,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 9,
+   "cutoff": 0.5,
+   "ndomain": 159992,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 10,
+   "cutoff": 0.5,
+   "ndomain": 2888,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 11,
+   "cutoff": 0.5,
+   "ndomain": 28014,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 12,
+   "cutoff": 0.5,
+   "ndomain": 123859,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 13,
+   "cutoff": 0.5,
+   "ndomain": 106276,
+   "nmiss": 8,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 14,
+   "cutoff": 0.5,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 15,
+   "cutoff": 0.5,
+   "ndomain": 41475,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 16,
+   "cutoff": 0.5,
+   "ndomain": 49706,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 17,
+   "cutoff": 0.5,
+   "ndomain": 139064,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 18,
+   "cutoff": 0.5,
+   "ndomain": 124073,
+   "nmiss": 33,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 19,
+   "cutoff": 0.5,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 20,
+   "cutoff": 0.5,
+   "ndomain": 90425,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 21,
+   "cutoff": 0.5,
+   "ndomain": 63938,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 22,
+   "cutoff": 0.5,
+   "ndomain": 143817,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 23,
+   "cutoff": 0.5,
+   "ndomain": 129273,
+   "nmiss": 44,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 24,
+   "cutoff": 0.5,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 25,
+   "cutoff": 0.5,
+   "ndomain": 124156,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 26,
+   "cutoff": 0.5,
+   "ndomain": 72194,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 27,
+   "cutoff": 0.5,
+   "ndomain": 146022,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 28,
+   "cutoff": 0.5,
+   "ndomain": 130976,
+   "nmiss": 54,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": false
+  },
+  {
+   "last_position": 29,
+   "cutoff": 0.5,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 30,
+   "cutoff": 0.5,
+   "ndomain": 140339,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 31,
+   "cutoff": 0.5,
+   "ndomain": 76322,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 6,
+   "cutoff": 0.7,
+   "ndomain": 10,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 7,
+   "cutoff": 0.7,
+   "ndomain": 16631,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 8,
+   "cutoff": 0.7,
+   "ndomain": 9072,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 9,
+   "cutoff": 0.7,
+   "ndomain": 159590,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 11,
+   "cutoff": 0.7,
+   "ndomain": 4162,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 12,
+   "cutoff": 0.7,
+   "ndomain": 72052,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 13,
+   "cutoff": 0.7,
+   "ndomain": 57100,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 14,
+   "cutoff": 0.7,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 15,
+   "cutoff": 0.7,
+   "ndomain": 7212,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 16,
+   "cutoff": 0.7,
+   "ndomain": 10155,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 17,
+   "cutoff": 0.7,
+   "ndomain": 98185,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 18,
+   "cutoff": 0.7,
+   "ndomain": 81263,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 19,
+   "cutoff": 0.7,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 20,
+   "cutoff": 0.7,
+   "ndomain": 29131,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 21,
+   "cutoff": 0.7,
+   "ndomain": 16622,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 22,
+   "cutoff": 0.7,
+   "ndomain": 109001,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 23,
+   "cutoff": 0.7,
+   "ndomain": 91193,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 24,
+   "cutoff": 0.7,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 25,
+   "cutoff": 0.7,
+   "ndomain": 52638,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 26,
+   "cutoff": 0.7,
+   "ndomain": 21788,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 27,
+   "cutoff": 0.7,
+   "ndomain": 115831,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 28,
+   "cutoff": 0.7,
+   "ndomain": 95156,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 29,
+   "cutoff": 0.7,
+   "ndomain": 159999,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 30,
+   "cutoff": 0.7,
+   "ndomain": 65495,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  },
+  {
+   "last_position": 31,
+   "cutoff": 0.7,
+   "ndomain": 24961,
+   "nmiss": 0,
+   "nuncov": 0,
+   "nmissing": 0,
+   "ninvalid": 0,
+   "certified": true
+  }
+ ]
+}
