@@ -5,6 +5,8 @@ An expression gives an integer at every place:
   ("step", kind, step)                    any step of compose_program, rich_steps or derived_steps
   ("bin", how, a, b)                      two quantities combined
   ("if", test, a, b)                      a where the test is not 0, else b
+  ("map", table, a)                       a value replaced through a table of (from, to) pairs
+  ("pick", places, a)                     the parts a[i] at the places with places[p] = i
   ("moved", places)                       the sorted values in a fixed rearrangement
   ("fold", way, start, test, then, else[, input])  a running value B carried along the sequence, updated from the own (or input) value C and its neighbour L
   ("agg", kind, window, q, rel, k, v, d)  over the places R of a window where k(R) rel q(here): a summary of v(R), or d if there are none
@@ -16,6 +18,7 @@ import torch
 
 import compose_program as old
 import derived_steps as deep
+import recover_unlisted as wide
 import rich_steps as rich
 
 N, V, D, P = old.N, old.V, old.D, rich.P
@@ -31,7 +34,7 @@ RELS = {"=": torch.eq, "!=": torch.ne, "<": torch.lt, ">": torch.gt, "any": lamb
 RELS |= {f"within {d}": (lambda k, q, d=d: (k - q).abs() <= d) for d in (1, 2, 3)}
 RELS |= {f"next {w} around": (lambda k, q, w=w: (k - q) % N <= w) for w in (1, 2, 3)}
 RELS |= {f"previous {w} around": (lambda k, q, w=w: (q - k) % N <= w) for w in (1, 2, 3)}
-KINDS = ("first", "last", "max", "min", "sum", "count", "distinct", "average", "nearest")
+KINDS = ("first", "last", "max", "min", "sum", "count", "distinct", "average", "nearest")                                                      # and "product", used by list_edits.py
 
 
 def aggregate(kind, m, v, d):
@@ -48,6 +51,8 @@ def aggregate(kind, m, v, d):
         got = torch.where(m, t, 10 ** 6).amin(-1)
     elif kind == "sum":
         return torch.where(m, t, 0).sum(-1, dtype=torch.int32)
+    elif kind == "product":
+        got = torch.where(m, t, 1).int().cumprod(-1, dtype=torch.int32)[..., -1]
     elif kind == "count":
         return m.sum(-1, dtype=torch.int32)
     elif kind == "nearest":                                                 # the distance to the closest selected place, whatever v is
@@ -100,7 +105,14 @@ def evaluate(e, s, memo=None):
     if e not in memo:
         go = lambda x: evaluate(x, s, memo)
         kind = e[0]
-        if kind == "own":
+        if kind == "map":
+            t = torch.zeros(V, dtype=torch.int32, device=D)
+            for a, b in e[1]:
+                t[a] = b
+            r = t[(go(e[2]) % V).long()]
+        elif kind == "pick":
+            r = torch.stack([go(q) for q in e[2]])[torch.tensor(e[1], device=D), :, P].T
+        elif kind == "own":
             r = s.int()
         elif kind == "place":
             r = P.int().expand_as(s)
@@ -108,7 +120,7 @@ def evaluate(e, s, memo=None):
             r = torch.full(s.shape, e[1], dtype=torch.int32, device=D)
         elif kind == "step":
             r = {"listed": lambda: old.steps(s.to(torch.int8)[None])[0, old.STEPS.index(e[2])], "rich": lambda: rich.apply(e[2], s.to(torch.int8)),
-                 "derived": lambda: deep.apply(e[2], s.to(torch.int8)), "quantity": lambda: deep.derived(s.to(torch.int16), [e[2]])[0]}[e[1]]().int()
+                 "derived": lambda: deep.apply(e[2], s.to(torch.int8)), "general": lambda: wide.run([("general", e[2])], s.to(torch.int8)), "quantity": lambda: deep.derived(s.to(torch.int16), [e[2]])[0]}[e[1]]().int()
         elif kind == "bin":
             r = LEVEL[e[1]](go(e[2]), go(e[3]))
         elif kind == "moved":
@@ -141,15 +153,21 @@ def rules(e, a, b):
         kind = x[0]
         if kind == "moved":
             up = node(SORTED[0])
-        parts = [node(y) for y in x[1:] if isinstance(y, tuple)] if kind in ("bin", "if", "agg", "fold") else []
+        if kind == "pick":
+            pieces = [node(y) for y in x[2]]
+        parts = [node(y) for y in x[2 if kind == "map" else 1:] if isinstance(y, tuple)] if kind in ("bin", "if", "agg", "fold", "map") else []
         n = names[x] = f"e{len(names)}{b}"
         head, here = f"{n}(I,P,V) :- ", f"{a}(I,P,_)"
-        if kind == "place":
+        if kind == "map":
+            out.extend([f"t{n}({k},{v})." for k, v in x[1]] + [f"{head}{parts[0]}(I,P,W), t{n}(((W%10)+10)%10,V)."])
+        elif kind == "pick":
+            out.extend([f"q{n}({p},{i})." for p, i in enumerate(x[1])] + [f"{head}q{n}(P,{i}), {y}(I,P,V)." for i, y in enumerate(pieces)])
+        elif kind == "place":
             out.append(f"{head}{here}, V=P.")
         elif kind == "const":
             out.append(f"{n}(I,P,{x[1]}) :- {here}.")
         elif kind == "step":
-            out.extend({"listed": lambda: old.step_rules("step", x[2], a, n, ""), "rich": lambda: rich.step_rules(x[2], a, n), "derived": lambda: deep.step_rules(x[2], a, n),
+            out.extend({"listed": lambda: old.step_rules("step", x[2], a, n, ""), "rich": lambda: rich.step_rules(x[2], a, n), "derived": lambda: deep.step_rules(x[2], a, n), "general": lambda: wide.general_rules(x[2], a, n),
                         "quantity": lambda: deep.derived_rules(x[2], a, n)}[x[1]]())
         elif kind == "bin":
             both, how = f"{parts[0]}(I,P,A), {parts[1]}(I,P,B)", BIN[x[1]]
@@ -188,7 +206,10 @@ def rules(e, a, b):
             elif how == "distinct":
                 out.extend([f"h{n}(I,P,T) :- g{n}(I,P,R), {v}(I,R,T).", f"{head}{here}, V = count : {{ h{n}(I,P,_) }}."])
             else:
-                if how == "average":
+                if how == "product":
+                    out.extend([f"p{n}(I,P,-1,1) :- g{n}(I,P,_).", f"p{n}(I,P,R,V) :- p{n}(I,P,S,W), R=S+1, g{n}(I,P,R), {v}(I,R,T), V=W*T.",
+                                f"p{n}(I,P,R,V) :- p{n}(I,P,S,V), R=S+1, R<8, !g{n}(I,P,R).", f"{head}p{n}(I,P,7,V)."])
+                elif how == "average":
                     out.append(f"{head}g{n}(I,P,_), A = sum T : {{ g{n}(I,P,R), {v}(I,R,T) }}, B = count : {{ g{n}(I,P,_) }}, V=A/B.")
                 elif how == "nearest":
                     out.append(f"{head}g{n}(I,P,_), V = min T : {{ g{n}(I,P,R), T=max(R-P,P-R) }}.")
@@ -344,6 +365,16 @@ def digits(t):
     return (t % V).to(torch.int8)
 
 
+def comparisons(core, ct, s, memo):
+    """Every distinct comparison of two quantities: (streams of 0 and 1, naming function)."""
+    hows = ("=", "<", "<=")
+    tt = torch.cat([LEVEL[how](ct[:, None], ct[None]).flatten(0, 1).to(torch.int8) for how in hows])
+    size, totals = len(core) ** 2, [b2("<=", x, const(t)) for x in SUMS for t in range(V, 45)]
+    k = fresh(tt)
+    tt, kept = torch.cat([tt[k], pool_values(totals, s, memo).to(torch.int8)]), k.tolist()
+    return tt, lambda i: totals[i - len(kept)] if i >= len(kept) else b2(hows[kept[i] // size], core[kept[i] % size // len(core)], core[kept[i] % len(core)])
+
+
 def all_streams(s):
     """Yield (streams [k, n, place] int8, naming function)."""
     memo = {}
@@ -351,21 +382,11 @@ def all_streams(s):
     core, ct = pool(CORE, s, memo)
     yield digits(torch.cat([mt, pool_values(MODS, s, memo)])), lambda i: (many + MODS)[i]
     # two quantities combined, and the result set against the own value
-    tests, tt = [], []
     for how in FREE:
         for i in range(0, len(many), 40):
             t = LEVEL[how](mt[i:i + 40, None], mt[None])
             yield digits(t.flatten(0, 1)), lambda c, i=i, how=how: b2(how, many[i + c // len(many)], many[c % len(many)])
-        if how in ("=", "<", "<="):
-            t = LEVEL[how](ct[:, None], ct[None]).flatten(0, 1).to(torch.int8)
-            tt.append(t)
-            tests.append(how)
-    size = len(core) ** 2
-    totals = [b2("<=", x, const(t)) for x in SUMS for t in range(V, 45)]
-    tt = torch.cat(tt)
-    k = fresh(tt)
-    tt, kept = torch.cat([tt[k], pool_values(totals, s, memo).to(torch.int8)]), k.tolist()
-    test = lambda i: totals[i - len(kept)] if i >= len(kept) else b2(tests[kept[i] // size], core[kept[i] % size // len(core)], core[kept[i] % len(core)])
+    tt, test = comparisons(core, ct, s, memo)
     some, st = pool([OWN, *TOPS, *SUMS, *SAME[:3], *READS, *EDGE, *DENSE, *AVERAGES, PLACE], s, memo)
     for how in ("+", "-", "max", "min", "gap"):
         t = LEVEL[how](st[:, None], st[None]).flatten(0, 1)
