@@ -8,7 +8,9 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
 - **The checking works.** Small finite domains can be checked completely, and the checker has repeatedly rejected rules that
   looked right on samples.
 - **Rules have matched models closely only on narrow tasks,** mainly copying from the context.
-- **No model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
+- **Small planted algorithms can be recovered** by one fixed method: six of six fresh toy transformers, as tables of 3 to 27 rows.
+  The tasks were easy, and the registered verdict is "mixed" because of a control. [Outcome](planted-algorithms-outcome.md).
+- **No language model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
 - **Looking inside the models has not yet produced a better certified rule** than looking at tokens and answers.
 
 ## What is `proved`
@@ -23,6 +25,7 @@ Each holds only on its domain, against recorded answers from one model.
 | [Copying with one rule](confident-copy-outcome.md), pythia-14m | 1,777,244 contexts where the model is at least 70% confident; cutoff chosen after seeing the data |
 | [Guarded copying](guarded-copy-benchmark.md), Qwen2.5-0.5B | 96 fresh cases; the same guard [fails on broader sets](copy-generalization.md) |
 | [31 learned circuits](native-trace-runb-outcome.md), Qwen2.5-0.5B | 86 to 102 cases each |
+| [Tables for three planted algorithms](planted-algorithms-outcome.md), toy transformers | every input: 177,147 contexts each for two, 2,500 for one |
 | [Counting up by one](number-sequence-outcome.md), pythia-1.4b | 1,657 confident contexts |
 
 These are the main certificates, not every one retained in the repository.
@@ -71,7 +74,7 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | A general method | one approach passes fixed criteria on two tasks that are not copying |
 | Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
 
-**Next step:** that last row. With a known algorithm, a failure can be traced to the method rather than to the model
-having no short description. The `equivalent-student` study and threx are starting points. No plan or criteria exist yet.
+**Progress on that last row:** the [first study](planted-algorithms-outcome.md) recovered every fresh host it was tried on. The next step
+is larger vocabularies, where rules must use relations between tokens instead of listing them.
 
-**Decided on 2026-12-21:** this comes first, and the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md) is on hold.
+**Decided on 2026-12-21:** this comes before the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md), which is on hold.

@@ -1,0 +1,14 @@
+.decl query(i:number, p:number)
+.input query
+// count of current token in all
+.decl f0(i:number, v:number)
+f0(I,N) :- query(I,P), tok(I,P,T), N = count : { tok(I,R,T) }.
+// different tokens in all
+.decl f1(i:number, v:number)
+.decl g1(i:number, t:number)
+g1(I,T) :- tok(I,_,T).
+f1(I,N) :- query(I,P), N = count : { g1(I,_) }.
+.decl table(v0:number, v1:number, out:number)
+.input table
+.decl cdecide(inst:number, out:number)
+cdecide(I,T) :- f0(I,V0), f1(I,V1), table(V0,V1,T).
