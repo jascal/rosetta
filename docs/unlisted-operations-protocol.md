@@ -9,8 +9,8 @@ and only 4 of 30 when one was missing. Can one fixed method recover programs who
 
 A separate agent (another instance of the same Claude model, working alone) wrote 48 kinds of operation. It was told to make them natural, varied, sayable in one sentence and
 not expressible as one step of the old method. It shuffled them at random into six batches of eight and reported nothing about their
-content. **The method's author opens a batch only after its round has been judged.** The file's SHA-256 is recorded below; each
-batch is published once opened.
+content. **The method's author opens a batch only after its round has been judged.** Each batch is published once
+opened. The file's SHA-256 is `7398da91033f61ba322c4fa5e9815ae31c2015b9b840b3f0967555156b06074d`.
 
 Round r trains 30 fresh transformers on two-operation programs: one operation from batch r, one from the old generator, in alternating
 order. Architecture and training inputs are as before; training is twice as long (8,000 steps).
