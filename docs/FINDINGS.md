@@ -13,7 +13,8 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
   "mixed". Most of the misses were hosts that do not follow their own program on unusual inputs.
 - **Small transformers trained on generated programs are recovered** at [one, two and three combined operations](generated-programs-outcome.md)
   (30, 30 and 28 of 30; no controls). Recovery collapses at four operations (7 of 30), and with one operation the search language lacks
-  (4 of 30).
+  (4 of 30). A later search that builds steps from parts recovers [25 of 27](unlisted-operations-outcome.md) with a sealed operation; 16 of
+  those 25 involve operations that had also turned up in practice sets.
 - **No language model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
 - **Looking inside the models has not yet produced a better certified rule** than looking at tokens and answers.
 
@@ -79,7 +80,8 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
 
 **Progress on that last row:** three studies so far: [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
-vocabularies on public models, and [our own models](generated-programs-outcome.md) trained on generated programs. Open next: longer
-programs guided by the model's internal states, and learning operations that nobody listed.
+vocabularies on public models, and [our own models](generated-programs-outcome.md) trained on generated programs. [Operations nobody
+listed](unlisted-operations-outcome.md) failed twice (0 of 29, 11 of 23), then passed (25 of 27), though most of that batch's operations
+resembled ones used in practice. Open next: operations from a source that is not a language model, and longer programs.
 
 **Decided on 2026-12-21:** this comes before the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md), which is on hold.

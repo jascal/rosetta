@@ -1,0 +1,17 @@
+('sealed average', 'all') | same as none; closest 0.46 set 2 ('practice running mean', 'right')
+('sealed block sort', 2, 'up') | same as [('set 2', ('practice sort blocks', 2, 'up')), ('set 4', ('practice sort adjacent pairs', 0))]
+('sealed block sort', 4, 'down') | same as [('set 2', ('practice sort blocks', 4, 'down'))]
+('sealed block sort', 4, 'up') | same as [('set 2', ('practice sort blocks', 4, 'up'))]
+('sealed distance to larger', 'larger', 'before') | same as none; closest 0.62 set 1 ('practice span', 'at most')
+('sealed distance to larger', 'smaller', 'after') | same as [('set 4', ('practice wait for larger', 'smaller'))]
+('sealed distance to larger', 'smaller', 'before') | same as none; closest 0.62 set 1 ('practice span', 'at least')
+('sealed partition', 'at least', 4) | same as [('set 1', ('practice partition', 4, 'behind')), ('set 3', ('practice partition', 4, 'large first'))]
+('sealed partition', 'at least', 7) | same as [('set 1', ('practice partition', 7, 'behind')), ('set 3', ('practice partition', 7, 'large first'))]
+('sealed partition', 'below', 4) | same as [('set 1', ('practice partition', 4, 'front')), ('set 2', ('practice partition', 4)), ('set 3', ('practice partition', 4, 'small first'))]
+('sealed peaks kept', 'peak') | same as [('set 1', ('practice peaks', 'larger')), ('set 2', ('practice keep peaks', 'larger')), ('set 3', ('practice peaks', 0))]
+('sealed peaks kept', 'valley') | same as [('set 1', ('practice peaks', 'smaller'))]
+('sealed record count', 'high', 'left') | same as [('set 1', ('practice records so far', 'larger'))]
+('sealed record count', 'low', 'right') | same as none; closest 0.38 set 1 ('practice run length',)
+('sealed segment maximum', 4) | same as [('set 2', ('practice segment maximum', 5))]
+('sealed time since event', 'after', 7) | same as none; closest 0.51 set 3 ('practice wait for larger',)
+('sealed time since event', 'before', 8) | same as none; closest 0.47 set 4 ('practice nesting depth', 6, 6)

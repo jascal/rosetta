@@ -43,3 +43,35 @@ So the search is reliable once the words exist, and the vocabulary is the bottle
 
 *Procedure:* a first attempt was stopped during training because another program had used up the machine's memory. Nothing had been saved or
 judged. The run was restarted with the same seed.
+
+## Round 3: search small expressions. Success, 25 of 27 (93%)
+
+[Criteria](unlisted-operations-round3-prereg.md), method frozen in `254027f`. Three models were left out because the old method recovers
+them. Of the other 27, 25 were recovered (needed: 70%), and none of 30 controls. The closest control still disagreed on 36% of cases. The
+prediction was 65% to 85%. The recovered programs have 5 to 29 clauses. On the 160,000 test cases each, 22 match the model exactly
+and three differ on at most 0.07%.
+
+**What this does not show.** Six of the batch's eight kinds had also turned up, in the same or a mirrored form, in the four practice sets used
+to widen the language. The practice authors never saw the sealed file. They thought of the same operations independently, because they are
+the same kind of model. A comparison made after judging (`practice_overlap.py`) splits the result:
+
+| The sealed operation | Recovered |
+|---|---|
+| gives the same output as some practice operation | 16 of 16 |
+| does not | 9 of 11 |
+| ... of these, kinds with no close practice relative (overall average, time since an event) | 5 of 7 |
+
+So the method now covers most of what *this kind of author* calls a natural operation. The evidence for operations from elsewhere is
+much thinner: 5 of 7 models, from two kinds. The split was not planned in advance.
+
+**Both misses** use the same kind: how long ago a value of at least a threshold occurred, with a count past the end when there is none. The
+language could only write this as a countdown (1, 0, -1, ...), not as a count up from the event. That was enough for the third model with that
+kind, whose second operation only asks which places hold one particular count. Both models had learned their programs, so the
+method is at fault.
+
+**What made the difference** was building steps from parts instead of listing whole steps, and measuring coverage on practice sets before
+spending a sealed batch. When first measured on each new set, coverage was 20, 46, 42 and 51 of 60 kinds. In round 2 the same check
+would have warned of the failure without training a model.
+
+**Status:** the finish line is met, so the study stops here. Batches 4 to 6 remain sealed. A stronger test would take operations from a source
+that is not a language model, such as existing program collections, and compare them with the practice sets *before* judging.

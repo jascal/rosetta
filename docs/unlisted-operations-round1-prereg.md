@@ -1,7 +1,7 @@
 # Unlisted operations, round 1 criteria: one general step
 
 Written 2026-12-21, before any sealed operation was seen. Finish line and exclusions:
-[the protocol](unlisted-operations-protocol.md). **Not run yet.**
+[the protocol](unlisted-operations-protocol.md). **Result:** [fail, 0 of 29](unlisted-operations-outcome.md).
 
 **Idea.** Replace the list by a recipe. A general step selects positions by a condition on place and value, then orders them and picks
 one, or summarises them (`py/general_steps.py`: 24 windows x 37 relations x 39 outputs = 34,632 steps).

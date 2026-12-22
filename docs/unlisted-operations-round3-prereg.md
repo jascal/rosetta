@@ -1,6 +1,6 @@
 # Unlisted operations, round 3 criteria: search small expressions
 
-Written 2026-12-22, before batch 3 was opened. Finish line and exclusions: [the protocol](unlisted-operations-protocol.md). **Not run yet.**
+Written 2026-12-22, before batch 3 was opened. Finish line and exclusions: [the protocol](unlisted-operations-protocol.md). **Result:** [success, 25 of 27](unlisted-operations-outcome.md).
 
 **Idea.** Rounds 1 and 2 listed whole steps. This round builds steps from parts. `py/expressions.py` composes quantities (values, places,
 running totals, ranks, last seen places, running values with a memory) by arithmetic, comparison, choice, and attention with *computed* queries

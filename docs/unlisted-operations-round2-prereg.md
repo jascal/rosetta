@@ -1,6 +1,6 @@
 # Unlisted operations, round 2 criteria: a richer language, ordered by internal evidence
 
-Written 2026-12-21, before batch 2 was opened. Finish line and exclusions: [the protocol](unlisted-operations-protocol.md). **Not run yet.**
+Written 2026-12-21, before batch 2 was opened. Finish line and exclusions: [the protocol](unlisted-operations-protocol.md). **Result:** [fail, 11 of 23](unlisted-operations-outcome.md).
 
 **Idea.** Round 1 lacked ways to combine quantities. The new language (`py/rich_steps.py`, about 1.4 million steps per stream) has:
 
