@@ -1,0 +1,605 @@
+{
+ "verdict": "mixed",
+ "deciding_mistakes": 994,
+ "predicted": 315,
+ "share": 0.31690140845070425,
+ "by_format": {
+  "and": [
+   138,
+   72
+  ],
+  "line": [
+   130,
+   73
+  ],
+  "arrow": [
+   726,
+   170
+  ]
+ },
+ "comparisons_predicted": {
+  "add 1": 0,
+  "add 2": 202,
+  "add 10": 124,
+  "repeat last": 124,
+  "go back one term": 4,
+  "correct plus 1": 0,
+  "correct minus 1": 0,
+  "twice the step": 86
+ },
+ "by_step": {
+  "-20": [
+   71,
+   57
+  ],
+  "-16": [
+   18,
+   14
+  ],
+  "-12": [
+   15,
+   6
+  ],
+  "-10": [
+   63,
+   7
+  ],
+  "-8": [
+   23,
+   17
+  ],
+  "-6": [
+   18,
+   0
+  ],
+  "6": [
+   226,
+   0
+  ],
+  "8": [
+   171,
+   92
+  ],
+  "10": [
+   84,
+   0
+  ],
+  "12": [
+   135,
+   47
+  ],
+  "16": [
+   84,
+   18
+  ],
+  "20": [
+   86,
+   57
+  ]
+ },
+ "by_terms": {
+  "4": [
+   186,
+   43
+  ],
+  "6": [
+   335,
+   113
+  ],
+  "8": [
+   473,
+   159
+  ]
+ },
+ "steps_2_and_4": {
+  "-4": [
+   194,
+   172
+  ],
+  "-2": [
+   90,
+   54
+  ],
+  "2": [
+   124,
+   116
+  ],
+  "4": [
+   615,
+   589
+  ]
+ },
+ "added_by_size_of_step": {
+  "2": [
+   [
+    1,
+    170
+   ],
+   [
+    0,
+    33
+   ],
+   [
+    -2,
+    5
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    -1,
+    1
+   ]
+  ],
+  "4": [
+   [
+    2,
+    761
+   ],
+   [
+    0,
+    19
+   ],
+   [
+    8,
+    14
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    10,
+    1
+   ],
+   [
+    -4,
+    1
+   ],
+   [
+    -2,
+    1
+   ]
+  ],
+  "6": [
+   [
+    2,
+    150
+   ],
+   [
+    4,
+    64
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    10,
+    2
+   ]
+  ],
+  "8": [
+   [
+    4,
+    109
+   ],
+   [
+    2,
+    37
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "10": [
+   [
+    0,
+    83
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    2,
+    15
+   ],
+   [
+    6,
+    9
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    -10,
+    2
+   ]
+  ],
+  "12": [
+   [
+    6,
+    53
+   ],
+   [
+    4,
+    33
+   ],
+   [
+    8,
+    24
+   ],
+   [
+    24,
+    15
+   ],
+   [
+    16,
+    7
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    18,
+    4
+   ]
+  ],
+  "16": [
+   [
+    8,
+    32
+   ],
+   [
+    4,
+    21
+   ],
+   [
+    32,
+    20
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    24,
+    5
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    48,
+    1
+   ]
+  ],
+  "20": [
+   [
+    10,
+    114
+   ],
+   [
+    0,
+    24
+   ],
+   [
+    40,
+    6
+   ],
+   [
+    12,
+    3
+   ],
+   [
+    30,
+    3
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    6,
+    1
+   ]
+  ]
+ },
+ "formats": {
+  "and": {
+   "contexts": 23976,
+   "confident": 3602,
+   "not_a_number": 0,
+   "equiv_on_all_mistakes": {
+    "ndomain": 351,
+    "nmiss": 81,
+    "nuncov": 0,
+    "nmissing": 0,
+    "ninvalid": 0,
+    "certified": false
+   },
+   "confident_by_step": {
+    "2": {
+     "correct": 1156,
+     "mistakes": 18
+    },
+    "-2": {
+     "correct": 738,
+     "mistakes": 45
+    },
+    "4": {
+     "correct": 245,
+     "mistakes": 49
+    },
+    "-4": {
+     "correct": 107,
+     "mistakes": 101
+    },
+    "6": {
+     "correct": 156,
+     "mistakes": 10
+    },
+    "-6": {
+     "correct": 51,
+     "mistakes": 6
+    },
+    "8": {
+     "correct": 56,
+     "mistakes": 5
+    },
+    "-8": {
+     "correct": 26,
+     "mistakes": 13
+    },
+    "10": {
+     "correct": 291,
+     "mistakes": 2
+    },
+    "-10": {
+     "correct": 160,
+     "mistakes": 19
+    },
+    "12": {
+     "correct": 59,
+     "mistakes": 15
+    },
+    "-12": {
+     "correct": 27,
+     "mistakes": 4
+    },
+    "16": {
+     "correct": 14,
+     "mistakes": 7
+    },
+    "-16": {
+     "correct": 12,
+     "mistakes": 10
+    },
+    "20": {
+     "correct": 107,
+     "mistakes": 2
+    },
+    "-20": {
+     "correct": 46,
+     "mistakes": 45
+    }
+   }
+  },
+  "line": {
+   "contexts": 22680,
+   "confident": 3913,
+   "not_a_number": 0,
+   "equiv_on_all_mistakes": {
+    "ndomain": 278,
+    "nmiss": 57,
+    "nuncov": 0,
+    "nmissing": 0,
+    "ninvalid": 0,
+    "certified": false
+   },
+   "confident_by_step": {
+    "2": {
+     "correct": 992,
+     "mistakes": 52
+    },
+    "-2": {
+     "correct": 628,
+     "mistakes": 1
+    },
+    "4": {
+     "correct": 382,
+     "mistakes": 80
+    },
+    "-4": {
+     "correct": 67,
+     "mistakes": 15
+    },
+    "6": {
+     "correct": 294,
+     "mistakes": 20
+    },
+    "-6": {
+     "correct": 37,
+     "mistakes": 1
+    },
+    "8": {
+     "correct": 105,
+     "mistakes": 11
+    },
+    "-8": {
+     "correct": 15,
+     "mistakes": 2
+    },
+    "10": {
+     "correct": 552,
+     "mistakes": 10
+    },
+    "-10": {
+     "correct": 115,
+     "mistakes": 3
+    },
+    "12": {
+     "correct": 107,
+     "mistakes": 33
+    },
+    "-12": {
+     "correct": 23,
+     "mistakes": 1
+    },
+    "16": {
+     "correct": 38,
+     "mistakes": 7
+    },
+    "-16": {
+     "correct": 11,
+     "mistakes": 1
+    },
+    "20": {
+     "correct": 251,
+     "mistakes": 26
+    },
+    "-20": {
+     "correct": 18,
+     "mistakes": 15
+    }
+   }
+  },
+  "arrow": {
+   "contexts": 23976,
+   "confident": 4247,
+   "not_a_number": 1,
+   "equiv_on_all_mistakes": {
+    "ndomain": 1388,
+    "nmiss": 633,
+    "nuncov": 0,
+    "nmissing": 0,
+    "ninvalid": 0,
+    "certified": false
+   },
+   "confident_by_step": {
+    "2": {
+     "correct": 1060,
+     "mistakes": 54
+    },
+    "-2": {
+     "correct": 466,
+     "mistakes": 44
+    },
+    "4": {
+     "correct": 212,
+     "mistakes": 486
+    },
+    "-4": {
+     "correct": 44,
+     "mistakes": 78
+    },
+    "6": {
+     "correct": 166,
+     "mistakes": 196
+    },
+    "-6": {
+     "correct": 16,
+     "mistakes": 11
+    },
+    "8": {
+     "correct": 56,
+     "mistakes": 155
+    },
+    "-8": {
+     "correct": 9,
+     "mistakes": 8
+    },
+    "10": {
+     "correct": 411,
+     "mistakes": 72
+    },
+    "-10": {
+     "correct": 109,
+     "mistakes": 41
+    },
+    "12": {
+     "correct": 98,
+     "mistakes": 87
+    },
+    "-12": {
+     "correct": 10,
+     "mistakes": 10
+    },
+    "16": {
+     "correct": 38,
+     "mistakes": 70
+    },
+    "-16": {
+     "correct": 12,
+     "mistakes": 7
+    },
+    "20": {
+     "correct": 130,
+     "mistakes": 58
+    },
+    "-20": {
+     "correct": 21,
+     "mistakes": 11
+    }
+   }
+  }
+ }
+}
