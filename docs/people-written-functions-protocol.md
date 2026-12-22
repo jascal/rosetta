@@ -28,7 +28,7 @@ a language model, and most of them had also turned up in practice. Does the same
 - **Stop:** success, or three rounds in a row under the line, or no full batch left. After each round its functions may be read and used for development.
 
 **Round 1** uses the method of the last study *unchanged* (`py/recover_expressions.py` as merged in `5ed2542`), so nothing can have been fitted to this
-source. **Prediction:** 35% to 65% recovered.
+source. **Prediction:** 35% to 65% recovered. **Result:** [fail, 17 of 32](people-written-functions-outcome.md).
 
 ## Locked before round 1
 
