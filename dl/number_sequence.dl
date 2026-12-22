@@ -1,0 +1,7 @@
+// next = 2 * last - previous, over the last two numbers. Contexts end "previous , last ,". number(token, value) is the only table.
+.decl number(token:number, value:number)
+.input number
+.decl last(i:number, p:number)
+last(I,P) :- tok(I,_,_), P = max Q : { tok(I,Q,_) }.
+.decl cdecide(inst:number, out:number)
+cdecide(I,T) :- last(I,P), tok(I,P-1,A), tok(I,P-3,B), number(A,X), number(B,Y), number(T,2*X-Y).
