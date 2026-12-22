@@ -34,9 +34,9 @@ cdecide(I,V) :- query(I,P), s3(I,P,V).
 - **The two level 3 misses** have a learned value table in the middle of the chain. This was the known gap.
 - **Length.** The search stops at three steps (plus a table). The longer models it did recover mostly have a shorter equivalent, or end
   in a table. The limit is the search, not the models: all the four-operation models follow their programs on at least 99.9% of cases.
-- **Vocabulary.** With only two operations, one of them missing from the language, recovery falls from 30 of 30 to 4 of 30. Three of the
-  four have an equivalent in the language, such as "second largest of all" for sorted position 6; the fourth has one because the planted
-  operation simplifies. The best approximate rules here agree with the model on 13% to 94% of learning cases.
+- **Vocabulary.** With only two operations, one of them missing from the language, recovery falls from 30 of 30 to 4 of 30. Two of
+  the four use "second largest of all", which the language can say as sorted position 6. In the other two the planted operation
+  simplifies to something it can say. The best approximate rules here agree with the model on 13% to 94% of learning cases.
 
 ## How to read it
 
