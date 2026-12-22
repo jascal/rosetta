@@ -32,7 +32,7 @@ def _host(path, answer, x):
 
 def test_recovers_a_planted_rule_and_rejects_noise(tmp_path):
     x = RNG.integers(0, 3, (3000, 6))
-    count = (x == x[:, :1]).sum(1, keepdims=True) * np.ones((1, 6), int)
+    count = (x == 2).sum(1, keepdims=True) * np.ones((1, 6), int)                 # two features: current token, count of 2
     planted = _host(tmp_path / "a.npz", count * (x == 1), x)
     assert planted["verdict"] == "complete" and planted["rows"] <= 40
     assert _host(tmp_path / "b.npz", RNG.integers(0, 3, x.shape), x)["verdict"] == "no"
