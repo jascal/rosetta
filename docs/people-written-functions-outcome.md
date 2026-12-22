@@ -1,5 +1,11 @@
 # Outcome: functions written by people
 
+**Verdict: success in the third round.** A method frozen in advance recovered 31 of 32 models trained on functions that people wrote for another purpose, and
+none of 30 random-weight controls. Two earlier rounds failed (17 of 32, 24 of 35).
+
+**The better estimate is about 85 to 90%, not 97%.** Round 3's batch was an easy one: round 2's method, run on it afterwards, recovers 27 of 32. A repeat of the frozen
+method on the last unopened batch gave 25 of 32 (78%). Both batches together: 56 of 64, and 50 of 58 among functions not known before.
+
 Rounds under the [protocol](people-written-functions-protocol.md), newest last. Results and opened batches: `reference/benchmarks/people_written_functions/`.
 
 ## Round 1: last study's method, unchanged. Fail, 17 of 32 (53%)
@@ -70,3 +76,42 @@ The run was stopped once by the operating system, short of memory because of ano
 
 The verdict is settled. Because it came at the third attempt, the same frozen method (`acc506f`) is also run once on batch 4: 40 models, no new controls. Its result is
 reported here whatever it is, and does not change the verdict.
+
+### Result of the repeat: 25 of 32 (78%)
+
+| | left out | remaining | recovered |
+|---|---|---|---|
+| all models | 8 | 32 | 25 (78%) |
+| not known before | 5 | 28 | 21 (75%) |
+| known before | 3 | 4 | 4 |
+
+It would have met both lines, the second with one model to spare. The seven misses:
+
+| Kind | Functions |
+|---|---|
+| the model did not fully learn its function (98.7% of cases right) | product of elements |
+| runs that depend on two values | count from element 1 up to each element; count up and down between elements |
+| three or more dependent steps | unique elements, prepended and appended by their sum; the alternating arrangement (largest, append the next, prepend the next), of the unique elements |
+| two selections joined | elements greater than element 1, followed by those smaller |
+| sublists marked off by 0s | element 1 of each sublist (round 3's only miss was also about such sublists) |
+
+## Was round 3's batch easier? (after the fact)
+
+The same 32 models, each searched once by the earlier frozen methods:
+
+| method | recovered |
+|---|---|
+| round 2's | 27 of 32 (84%) |
+| round 3's | 31 of 32 (97%) |
+
+So round 2's method would have passed on this batch. The new steps are worth four models here; the rest of the jump from 69% is the draw of functions.
+
+## What this does and does not show
+
+- `empirical`: these figures hold for 4-layer transformers trained on one function each, with 8 digits in and out. Each recovered program was compared with its model by
+  `dl/equiv.dl` on 20,000 unseen sequences, not on every possible input, so none is `proved` for the whole input space.
+- "Not known before" means no *exact* match with an earlier operation. Many functions are close relatives of ones already read ("remove element 5" after "remove element 3").
+- Success came at the third attempt, and between rounds the language was widened using the opened batches. The repeat is the only figure free of that choice.
+- The author is a language model that may have met this public collection in training.
+- What is still missed is mostly composition: three dependent steps, or two results joined. That points to longer programs as the next question.
+- Functions and batches: `list_functions.py` and `kept_functions.json`, published now that the study has ended. All four batches are used up.

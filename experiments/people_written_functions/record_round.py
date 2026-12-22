@@ -1,4 +1,6 @@
-"""Store one judged round and print its verdict. usage: record_round.py FUNCTIONS_FILE ROUND RUN_DIR KNOWN_JSON RESULT.json..."""
+"""Store one judged round and print its verdict. usage: record_round.py FUNCTIONS_FILE ROUND RUN_DIR KNOWN_JSON RESULT.json...
+
+ROUND "repeat" is the declared repeat on batch 4: no controls and no verdict."""
 import json
 from pathlib import Path
 import sys
@@ -7,7 +9,7 @@ import numpy as np
 
 from prepare import load
 
-out = Path(__file__).resolve().parents[2] / "reference/benchmarks/people_written_functions" / f"round{sys.argv[2]}"
+out = Path(__file__).resolve().parents[2] / "reference/benchmarks/people_written_functions" / (f"round{sys.argv[2]}" if sys.argv[2] != "repeat" else "repeat")
 functions, run, known, results = load(sys.argv[1]), Path(sys.argv[3]), json.loads(Path(sys.argv[4]).read_text()), {}
 for f in sys.argv[5:]:
     new = json.loads(Path(f).read_text())
@@ -15,7 +17,7 @@ for f in sys.argv[5:]:
     results |= new
 results = dict(sorted(results.items()))
 hosts, controls = ({k: r for k, r in results.items() if k.startswith(g)} for g in ("host", "control"))
-assert (len(hosts), len(controls)) == (40, 30)
+assert (len(hosts), len(controls)) == (40, 0 if sys.argv[2] == "repeat" else 30)
 
 
 def count(rs):
@@ -28,7 +30,7 @@ summary = {"models": count(list(hosts.values())), "not_known_before": count([r f
 m, n, c = summary["models"], summary["not_known_before"], summary["controls"]
 enough = m["remaining"] >= 20 and n["remaining"] >= 15
 ok = m["recovered"] >= .7 * m["remaining"] and n["recovered"] >= .7 * n["remaining"] and c["recovered"] <= .05 * 30
-summary["verdict"] = "untestable" if not enough else "success" if ok else "fail"
+summary["verdict"] = "none (repeat)" if sys.argv[2] == "repeat" else "untestable" if not enough else "success" if ok else "fail"
 programs, accuracy = (json.loads((run / f).read_text()) for f in ("programs.json", "hosts.json"))
 names = [p[0][1] for p in programs]
 out.mkdir(parents=True, exist_ok=True)

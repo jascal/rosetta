@@ -15,6 +15,9 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
   (30, 30 and 28 of 30; no controls). Recovery collapses at four operations (7 of 30), and with one operation the search language lacks
   (4 of 30). A later search that builds steps from parts recovers [25 of 27](unlisted-operations-outcome.md) with a sealed operation; 16 of
   those 25 involve operations that had also turned up in practice sets.
+- **Functions that people wrote for another purpose are mostly recovered too:** [success in the third round](people-written-functions-outcome.md), after
+  17 of 32 and 24 of 35. The frozen method recovered 31 of 32 on an easy batch and 25 of 32 on a repeat, and none of 30 random-weight controls. Misses are mostly
+  functions with three dependent steps or two joined results.
 - **No language model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
 - **Looking inside the models has not yet produced a better certified rule** than looking at tokens and answers.
 
@@ -79,9 +82,10 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | A general method | one approach passes fixed criteria on two tasks that are not copying |
 | Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
 
-**Progress on that last row:** three studies so far: [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
+**Progress on that last row:** five studies so far: [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
 vocabularies on public models, and [our own models](generated-programs-outcome.md) trained on generated programs. [Operations nobody
 listed](unlisted-operations-outcome.md) failed twice (0 of 29, 11 of 23), then passed (25 of 27), though most of that batch's operations
-resembled ones used in practice. Open next: operations from a source that is not a language model, and longer programs.
+resembled ones used in practice. [Functions written by people](people-written-functions-outcome.md) answered the overlap worry: 50 of 58 over the last two batches among
+functions with no exact match in earlier work. Open next: longer programs, where recovery collapsed at four operations.
 
 **Decided on 2026-12-21:** this comes before the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md), which is on hold.

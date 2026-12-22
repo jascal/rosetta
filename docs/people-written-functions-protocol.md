@@ -1,5 +1,7 @@
 # Functions written by people: test and finish line
 
+**Ended 2026-12-22: [success in round 3](people-written-functions-outcome.md).**
+
 Fixed on 2026-12-22, before the functions were fetched or translated.
 
 **Question.** The [last study](unlisted-operations-outcome.md) recovered 25 of 27 models with a sealed operation, but the operations came from
