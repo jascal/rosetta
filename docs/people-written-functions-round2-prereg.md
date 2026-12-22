@@ -1,6 +1,6 @@
 # Functions written by people, round 2 criteria: edit lists, and assemble
 
-Written 2026-12-22, before batch 2 was opened. Finish line and exclusions: [the protocol](people-written-functions-protocol.md). **Not run yet.**
+Written 2026-12-22, before batch 2 was opened. Finish line and exclusions: [the protocol](people-written-functions-protocol.md). **Result: [fail, 24 of 35](people-written-functions-outcome.md#round-2-list-edits-and-an-assembler-fail-24-of-35-69).**
 
 **Idea.** Round 1's language describes each output place by one rule. People's functions often *edit a list*. New in `py/list_edits.py`:
 
