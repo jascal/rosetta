@@ -11,6 +11,9 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
 - **Small planted algorithms can often be recovered** by a fixed method: [six of six](planted-algorithms-outcome.md) fresh toy
   transformers with 3 to 5 symbols, and [four of nine](relational-rules-outcome.md) hard ones with more. Both registered verdicts are
   "mixed". Most of the misses were hosts that do not follow their own program on unusual inputs.
+- **Small transformers trained on generated programs are recovered** at [one, two and three combined operations](generated-programs-outcome.md)
+  (30, 30 and 28 of 30; no controls). Recovery collapses at four operations (7 of 30), and with one operation the search language lacks
+  (4 of 30).
 - **No language model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
 - **Looking inside the models has not yet produced a better certified rule** than looking at tokens and answers.
 
@@ -75,8 +78,8 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | A general method | one approach passes fixed criteria on two tasks that are not copying |
 | Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
 
-**Progress on that last row:** two studies so far, [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
-vocabularies. The next step is to train our own small transformers on randomly generated programs, because the public benchmark has no
-known supply of fresh hard hosts left.
+**Progress on that last row:** three studies so far: [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
+vocabularies on public models, and [our own models](generated-programs-outcome.md) trained on generated programs. Open next: longer
+programs guided by the model's internal states, and learning operations that nobody listed.
 
 **Decided on 2026-12-21:** this comes before the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md), which is on hold.
