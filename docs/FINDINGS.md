@@ -1,0 +1,78 @@
+# What rosetta has established
+
+Written 2026-12-21. This is a summary; each linked document holds the evidence and limits. `proved` means a clean Datalog
+certificate over a stated finite domain. `empirical` is a measurement. `open` is neither.
+
+## In short
+
+- **The checking works.** Small finite domains can be checked completely, and the checker has repeatedly rejected rules that
+  looked right on samples.
+- **Rules have matched models closely only on narrow tasks,** mainly copying from the context.
+- **No model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
+- **Looking inside the models has not yet produced a better certified rule** than looking at tokens and answers.
+
+## What is `proved`
+
+Each holds only on its domain, against recorded answers from one model.
+
+| Result | Domain |
+|---|---|
+| [Composed rule equals the threx toy model](../reference/threx/COMPOSED_CERTIFICATE.md) | all 25 input pairs of one template |
+| [Copying at the separator](exhaustive-copy-outcome.md), pythia-14m | 640,000 contexts of one finite template |
+| [Copying with a word-pair guard](exhaustive-copy-outcome.md), pythia-14m | 3,952,058 of 4,320,000 contexts (91.5%), using 3,614 rules |
+| [Copying with one rule](confident-copy-outcome.md), pythia-14m | 1,777,244 contexts where the model is at least 70% confident; cutoff chosen after seeing the data |
+| [Guarded copying](guarded-copy-benchmark.md), Qwen2.5-0.5B | 96 fresh cases; the same guard [fails on broader sets](copy-generalization.md) |
+| [31 learned circuits](native-trace-runb-outcome.md), Qwen2.5-0.5B | 86 to 102 cases each |
+| [Counting up by one](number-sequence-outcome.md), pythia-1.4b | 1,657 confident contexts |
+
+These are the main certificates, not every one retained in the repository.
+
+**Not proved, despite the file name:** the `CERTIFICATE.md` files under `models/` are historical `empirical` measurements.
+pythia-160m's rules disagree with the model on 71.9% of the ordinary-text contexts they answer.
+
+## What was tried and did not work
+
+| Question | Result | Source |
+|---|---|---|
+| Can short token rules cover real text? | 4.84% coverage at 4.63% disagreement, from 16,280 rules. Coverage was still growing, but slowly for its cost | [Natural text](natural-text-outcome.md) |
+| Do neuron traces help find rules? | No added certified coverage; zeroing the selected neurons never changed a copy answer | [Run B](native-trace-runb-outcome.md), [run C](native-trace-runc-outcome.md) |
+| Do compiled tensor-product rules help? | No added certified coverage. On one of the two tasks they were never consulted | [Outcome](compiled-tpr-outcome.md) |
+| Can sparse features or the Jacobian lens drive rules? | Failed their checks, so not built | [Features](../SAE_BRIDGE.md), [lens](../JLENS_BRIDGE.md) |
+| Can the weights predict which words break copying? | Not with the five scores tried | [Word weights](copy-word-weights-outcome.md) |
+| Is attention the cause of those failures? | Registered answer "not attention", but the control was badly designed | [Attention](copy-attention-outcome.md) |
+| Do word effects simply add up? | Inconclusive | [Additive](copy-additive-outcome.md) |
+| Does copying in Qwen3.5-4B reduce to token rules? | Swapping internal parts moves some answers, but no token rule was certified | [Index](experiment-index.md) |
+| Does one rule fit a confident model on number sequences? | Mixed: 1.39% mismatches against a 1% limit | [Number sequences](number-sequence-outcome.md) |
+| Does a half-step rule predict its confident mistakes? | Mixed: 31.7% predicted, 50% needed | [Half step](half-step-outcome.md) |
+
+**A useful exception outside certification** (`empirical`, one model and one corpus): answers distilled from a model made a better
+logic expert than document retrieval, with 29 of 31 on target and no off-topic leaks. It does not generalise beyond its stored
+questions. See [EXPERTS.md](../EXPERTS.md).
+
+## What we learned about method
+
+1. **Choose the domain first.** Results came from domains small enough to check completely.
+2. **Say how confident the model is.** 99.9% of plain copying's misses were where pythia-14m was under 50% confident. Always give
+   the share left out: 86% in the number test. Confidence comes from the model, so a standalone program cannot use it to abstain.
+3. **Confident is not correct.** At steps of 6 or more in the half-step test, 21% of pythia-1.4b's confident answers were wrong.
+4. **Report rules against exact error.** One rule with 143 misses in 2.6 million says more than thousands of rules with none.
+5. **Check that a test can be passed before running it.** Two copy studies had controls or measures that could not decide the
+   question.
+6. **Test a pattern on fresh data.** The half-step rule fitted 54 of 55 old mistakes and 32% of the new deciding ones.
+
+## What is `open`, and what would justify restarting
+
+| Line | Restart if |
+|---|---|
+| n-gram rules on real text | a different kind of rule beats the 10x set's coverage on validation text at the same error |
+| Rules from inside the model | a method finds a rule on a fully checkable task that token-only search misses |
+| Predicting mistakes | a new hypothesis is fixed in advance and tested on new formats; the present answers are now used up |
+| Sparse features, Jacobian lens | the conditions in their own documents are met |
+| A general method | one approach passes fixed criteria on two tasks that are not copying |
+| Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
+
+**Suggested next step:** that last row. With a known algorithm, a failure can be traced to the method rather than to the model
+having no short description. The `equivalent-student` study and threx are starting points. No plan or criteria exist yet.
+
+**This differs from the recorded plan.** Qwen3.5-4B was named as the [next model target](qwen35-4b-migration.md). The suggestion
+above would put that on hold. Which one to follow is undecided.
