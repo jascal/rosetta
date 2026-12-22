@@ -1,0 +1,44 @@
+.decl query(i:number, p:number)
+.input query
+.decl cdecide(inst:number, out:number)
+// position
+.decl f0(i:number, v:number)
+f0(I,P) :- query(I,P).
+// current token
+.decl f1(i:number, v:number)
+f1(I,V) :- query(I,P), tok(I,P,V).
+// token at +1
+.decl f2(i:number, v:number)
+f2(I,V) :- query(I,P), tok(I,P+(1),V).
+f2(I,-1) :- query(I,P), R=P+(1), !tok(I,R,_).
+// token at -1
+.decl f3(i:number, v:number)
+f3(I,V) :- query(I,P), tok(I,P+(-1),V).
+f3(I,-1) :- query(I,P), R=P+(-1), !tok(I,R,_).
+.decl read(v0:number, source:number)
+.decl fixed(v0:number, out:number)
+.decl decode(value:number, out:number)
+read(0,1).
+read(1,2).
+read(2,1).
+read(3,2).
+read(4,1).
+read(5,2).
+read(6,1).
+read(7,2).
+read(8,0).
+decode(0,0).
+decode(1,1).
+decode(2,2).
+decode(3,3).
+decode(4,4).
+decode(5,5).
+decode(6,6).
+decode(7,7).
+decode(8,8).
+decode(9,9).
+decode(10,10).
+cdecide(I,T) :- query(I,_), f0(I,V0), read(V0,0), f1(I,W), decode(W,T).
+cdecide(I,T) :- query(I,_), f0(I,V0), read(V0,1), f2(I,W), decode(W,T).
+cdecide(I,T) :- query(I,_), f0(I,V0), read(V0,2), f3(I,W), decode(W,T).
+cdecide(I,T) :- query(I,_), f0(I,V0), fixed(V0,T).

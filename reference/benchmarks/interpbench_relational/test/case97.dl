@@ -1,0 +1,70 @@
+.decl query(i:number, p:number)
+.input query
+.decl cdecide(inst:number, out:number)
+// current token
+.decl f0(i:number, v:number)
+f0(I,V) :- query(I,P), tok(I,P,V).
+// largest in all
+.decl f1(i:number, v:number)
+f1(I,V) :- query(I,P), V = max T : { tok(I,R,T) }.
+.decl table(v0:number, v1:number, out:number)
+table(0,1,0).
+table(0,2,0).
+table(0,3,0).
+table(0,4,0).
+table(0,5,0).
+table(0,6,0).
+table(0,7,0).
+table(0,8,0).
+table(0,9,0).
+table(0,10,0).
+table(1,1,0).
+table(1,4,8).
+table(1,5,6).
+table(1,6,5).
+table(1,7,4).
+table(1,8,3).
+table(1,9,2).
+table(1,10,1).
+table(2,4,16).
+table(2,5,13).
+table(2,6,11).
+table(2,7,9).
+table(2,8,8).
+table(2,9,7).
+table(2,10,6).
+table(3,4,24).
+table(3,5,19).
+table(3,6,16).
+table(3,7,14).
+table(3,8,12).
+table(3,9,11).
+table(3,10,10).
+table(4,5,26).
+table(4,6,21).
+table(4,7,18).
+table(4,8,16).
+table(4,9,15).
+table(4,10,13).
+table(5,5,32).
+table(5,6,27).
+table(5,7,23).
+table(5,8,20).
+table(5,9,17).
+table(5,10,16).
+table(6,6,32).
+table(6,7,28).
+table(6,8,24).
+table(6,9,21).
+table(6,10,19).
+table(7,7,32).
+table(7,8,29).
+table(7,9,25).
+table(7,10,22).
+table(8,8,32).
+table(8,9,30).
+table(8,10,26).
+table(9,9,32).
+table(9,10,31).
+table(10,10,32).
+cdecide(I,T) :- f0(I,V0), f1(I,V1), table(V0,V1,T).

@@ -8,8 +8,9 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
 - **The checking works.** Small finite domains can be checked completely, and the checker has repeatedly rejected rules that
   looked right on samples.
 - **Rules have matched models closely only on narrow tasks,** mainly copying from the context.
-- **Small planted algorithms can be recovered** by one fixed method: six of six fresh toy transformers, as tables of 3 to 27 rows.
-  The tasks were easy, and the registered verdict is "mixed" because of a control. [Outcome](planted-algorithms-outcome.md).
+- **Small planted algorithms can often be recovered** by a fixed method: [six of six](planted-algorithms-outcome.md) fresh toy
+  transformers with 3 to 5 symbols, and [four of nine](relational-rules-outcome.md) hard ones with more. Both registered verdicts are
+  "mixed". Most of the misses were hosts that do not follow their own program on unusual inputs.
 - **No language model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
 - **Looking inside the models has not yet produced a better certified rule** than looking at tokens and answers.
 
@@ -74,7 +75,8 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | A general method | one approach passes fixed criteria on two tasks that are not copying |
 | Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
 
-**Progress on that last row:** the [first study](planted-algorithms-outcome.md) recovered every fresh host it was tried on. The next step
-is larger vocabularies, where rules must use relations between tokens instead of listing them.
+**Progress on that last row:** two studies so far, [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
+vocabularies. The next step is to train our own small transformers on randomly generated programs, because the public benchmark has no
+known supply of fresh hard hosts left.
 
 **Decided on 2026-12-21:** this comes before the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md), which is on hold.

@@ -1,0 +1,1454 @@
+{
+ "verdict": "mixed",
+ "hard": [
+  "case103",
+  "case110",
+  "case124",
+  "case44",
+  "case45",
+  "case63",
+  "case82",
+  "case93",
+  "case97"
+ ],
+ "complete": [
+  "case103",
+  "case45",
+  "case82",
+  "case93"
+ ],
+ "controls_valid": 38,
+ "controls_complete": 0.0,
+ "hosts": {
+  "case101": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.7987373957094657,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "case103": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": true,
+   "verdict": "complete",
+   "rows": 20,
+   "coverage": 1.0,
+   "error": 5.6327238726103165e-06,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 1,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case104": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case105": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.20011214555719906,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 10,
+   "sequences_judged": 19986
+  },
+  "case110": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.49431879296351705,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 19,
+   "coverage": 0.8888888888888888,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 19726
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case113": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.03404004369809643,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 30,
+   "sequences_judged": 19986
+  },
+  "case124": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.8816431497941662,
+   "hard": true,
+   "verdict": "no",
+   "rows": 81,
+   "coverage": 0.3403122782114975,
+   "error": 0.035784630153764665,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2162,
+    "nuncov": 117117
+   },
+   "answers_used": 2,
+   "sequences_judged": 19726
+  },
+  "case30": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.6343233079072286,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "case37": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.12606422856908114,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 8,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 167742,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 8,
+   "sequences_judged": 18638
+  },
+  "case44": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.22994221009709878,
+   "hard": true,
+   "verdict": "no",
+   "rows": 70,
+   "coverage": 0.7261763943807946,
+   "error": 0.001597877770107275,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 206,
+    "nuncov": 48613
+   },
+   "answers_used": 9,
+   "sequences_judged": 19726
+  },
+  "case45": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09311410327867249,
+   "hard": true,
+   "verdict": "complete",
+   "rows": 99,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 16,
+   "sequences_judged": 19726
+  },
+  "case49": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.27350464959371057,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 4,
+   "sequences_judged": 19726
+  },
+  "case55": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case63": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.23004488251342076,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 67,
+   "coverage": 0.7631495938806088,
+   "error": 0.0007897553234675425,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 107,
+    "nuncov": 42049
+   },
+   "answers_used": 9,
+   "sequences_judged": 19726
+  },
+  "case64": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case65": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case70": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case75": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case82": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09250295794342261,
+   "hard": true,
+   "verdict": "complete",
+   "rows": 99,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 16,
+   "sequences_judged": 19726
+  },
+  "case84": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case85": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case86": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.7271798331817693,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 2,
+   "sequences_judged": 19726
+  },
+  "case93": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": true,
+   "verdict": "complete",
+   "rows": 20,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case97": {
+   "confident_share": 0.9972425122473525,
+   "commonest_answer_share": 0.23028876795607198,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 59,
+   "coverage": 0.985579448596072,
+   "error": 8.023566360624921e-05,
+   "counts": {
+    "ndomain": 177039,
+    "nmiss": 14,
+    "nuncov": 2553
+   },
+   "answers_used": 35,
+   "sequences_judged": 19726
+  }
+ },
+ "controls": {
+  "random101_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9391223643377128,
+   "hard": true,
+   "verdict": "no",
+   "rows": 98,
+   "coverage": 0.1935688315153941,
+   "error": 0.008156700557183066,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 284,
+    "nuncov": 145056
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "random101_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9110666395970494,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 62,
+   "coverage": 0.33759186986446066,
+   "error": 0.0008233976681378038,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 50,
+    "nuncov": 119150
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "random103_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.8015439975749753,
+   "hard": true,
+   "verdict": "no",
+   "rows": 80,
+   "coverage": 0.06691675960661056,
+   "error": 0.1398989898989899,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 1662,
+    "nuncov": 165654
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "random103_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.4351892594874202,
+   "hard": true,
+   "verdict": "no",
+   "rows": 93,
+   "coverage": 0.02930142958531887,
+   "error": 0.5832372164552095,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 3034,
+    "nuncov": 172332
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "random104_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random104_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random105_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.47205062018426674,
+   "hard": true,
+   "verdict": "no",
+   "rows": 83,
+   "coverage": 0.14457342361875536,
+   "error": 0.004153047490867141,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 108,
+    "nuncov": 153869
+   },
+   "answers_used": 5,
+   "sequences_judged": 19986
+  },
+  "random105_2": {
+   "confident_share": 0.9999806645591036,
+   "commonest_answer_share": 0.5371924396964277,
+   "hard": true,
+   "verdict": "no",
+   "rows": 86,
+   "coverage": 0.17589370100628232,
+   "error": 0.0030975409317908842,
+   "counts": {
+    "ndomain": 179870,
+    "nmiss": 98,
+    "nuncov": 148232
+   },
+   "answers_used": 6,
+   "sequences_judged": 19986
+  },
+  "random110_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.3945358717865978,
+   "hard": true,
+   "verdict": "no",
+   "rows": 96,
+   "coverage": 0.020565074858900266,
+   "error": 0.526978909887702,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 1924,
+    "nuncov": 173883
+   },
+   "answers_used": 10,
+   "sequences_judged": 19726
+  },
+  "random110_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.3436103532908954,
+   "hard": true,
+   "verdict": "no",
+   "rows": 87,
+   "coverage": 0.014667612964277266,
+   "error": 0.6839477726574501,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 1781,
+    "nuncov": 174930
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "random113_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.23698483134661677,
+   "hard": true,
+   "verdict": "no",
+   "rows": 95,
+   "coverage": 0.04843390373261283,
+   "error": 0.7645775941230487,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 6661,
+    "nuncov": 171162
+   },
+   "answers_used": 15,
+   "sequences_judged": 19986
+  },
+  "random113_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.49467791989326837,
+   "hard": true,
+   "verdict": "no",
+   "rows": 94,
+   "coverage": 0.06409486640648454,
+   "error": 0.5793217104692514,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 6679,
+    "nuncov": 168345
+   },
+   "answers_used": 19,
+   "sequences_judged": 19986
+  },
+  "random124_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9802526719274057,
+   "verdict": "set aside"
+  },
+  "random124_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.6606725532185358,
+   "hard": true,
+   "verdict": "no",
+   "rows": 81,
+   "coverage": 0.045118118219608636,
+   "error": 0.36067415730337077,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2889,
+    "nuncov": 169524
+   },
+   "answers_used": 2,
+   "sequences_judged": 19726
+  },
+  "random30_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9391223643377128,
+   "hard": true,
+   "verdict": "no",
+   "rows": 52,
+   "coverage": 0.18771473364688615,
+   "error": 0.004857100547904635,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 164,
+    "nuncov": 146109
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "random30_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9110666395970494,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 62,
+   "coverage": 0.33759186986446066,
+   "error": 0.0008233976681378038,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 50,
+    "nuncov": 119150
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "random37_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.8051884031179715,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.263899321577184,
+   "error": 0.0018749858811304132,
+   "counts": {
+    "ndomain": 167742,
+    "nmiss": 83,
+    "nuncov": 123475
+   },
+   "answers_used": 7,
+   "sequences_judged": 18638
+  },
+  "random37_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.5035996343880621,
+   "hard": true,
+   "verdict": "no",
+   "rows": 83,
+   "coverage": 0.24492971348857173,
+   "error": 0.000535475234270415,
+   "counts": {
+    "ndomain": 167742,
+    "nmiss": 22,
+    "nuncov": 126657
+   },
+   "answers_used": 8,
+   "sequences_judged": 18638
+  },
+  "random44_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.633171013132291,
+   "hard": true,
+   "verdict": "no",
+   "rows": 74,
+   "coverage": 0.04435770049680625,
+   "error": 0.30387301587301585,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2393,
+    "nuncov": 169659
+   },
+   "answers_used": 10,
+   "sequences_judged": 19726
+  },
+  "random44_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.5556533388091955,
+   "hard": true,
+   "verdict": "no",
+   "rows": 94,
+   "coverage": 0.028135455743688535,
+   "error": 0.45585585585585586,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2277,
+    "nuncov": 172539
+   },
+   "answers_used": 10,
+   "sequences_judged": 19726
+  },
+  "random45_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.31161567269989343,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.03234310047652844,
+   "error": 0.7004528039010798,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 4022,
+    "nuncov": 171792
+   },
+   "answers_used": 16,
+   "sequences_judged": 19726
+  },
+  "random45_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.47860013494089004,
+   "hard": true,
+   "verdict": "no",
+   "rows": 71,
+   "coverage": 0.04445908952651323,
+   "error": 0.4837197516787026,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 3818,
+    "nuncov": 169641
+   },
+   "answers_used": 14,
+   "sequences_judged": 19726
+  },
+  "random49_1": {
+   "confident_share": 0.999775098516628,
+   "commonest_answer_share": 0.49469895543992803,
+   "hard": true,
+   "verdict": "no",
+   "rows": 92,
+   "coverage": 0.19170441484686634,
+   "error": 0.0033503791218479984,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 114,
+    "nuncov": 143466
+   },
+   "answers_used": 4,
+   "sequences_judged": 19726
+  },
+  "random49_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9472899371253679,
+   "hard": true,
+   "verdict": "no",
+   "rows": 90,
+   "coverage": 0.49457005418680366,
+   "error": 0.002380328690363655,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 209,
+    "nuncov": 89731
+   },
+   "answers_used": 4,
+   "sequences_judged": 19726
+  },
+  "random55_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random55_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random63_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.633171013132291,
+   "hard": true,
+   "verdict": "no",
+   "rows": 74,
+   "coverage": 0.04435770049680625,
+   "error": 0.30387301587301585,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2393,
+    "nuncov": 169659
+   },
+   "answers_used": 10,
+   "sequences_judged": 19726
+  },
+  "random63_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.5556533388091955,
+   "hard": true,
+   "verdict": "no",
+   "rows": 94,
+   "coverage": 0.028135455743688535,
+   "error": 0.45585585585585586,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2277,
+    "nuncov": 172539
+   },
+   "answers_used": 10,
+   "sequences_judged": 19726
+  },
+  "random64_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random64_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random65_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random65_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random70_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random70_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random75_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random75_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random82_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.37772693048588496,
+   "hard": true,
+   "verdict": "no",
+   "rows": 79,
+   "coverage": 0.04440839501165974,
+   "error": 0.6372399797057331,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 5024,
+    "nuncov": 169650
+   },
+   "answers_used": 13,
+   "sequences_judged": 19726
+  },
+  "random82_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.5845336227717641,
+   "hard": true,
+   "verdict": "no",
+   "rows": 90,
+   "coverage": 0.06397647774510798,
+   "error": 0.4618770910371544,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 5246,
+    "nuncov": 166176
+   },
+   "answers_used": 12,
+   "sequences_judged": 19726
+  },
+  "random84_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random84_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random85_1": {
+   "confident_share": 0.9997506527032181,
+   "commonest_answer_share": 0.3939202769912413,
+   "hard": true,
+   "verdict": "no",
+   "rows": 97,
+   "coverage": 0.18785072003245218,
+   "error": 0.005998440405494572,
+   "counts": {
+    "ndomain": 177492,
+    "nmiss": 200,
+    "nuncov": 144150
+   },
+   "answers_used": 7,
+   "sequences_judged": 19726
+  },
+  "random85_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9530640382528088,
+   "verdict": "set aside"
+  },
+  "random86_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9111883598814867,
+   "hard": true,
+   "verdict": "no",
+   "rows": 75,
+   "coverage": 0.3940653621278178,
+   "error": 0.0016437964551172099,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 115,
+    "nuncov": 107574
+   },
+   "answers_used": 2,
+   "sequences_judged": 19726
+  },
+  "random86_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.9828390389861832,
+   "verdict": "set aside"
+  },
+  "random93_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.5193170817565783,
+   "hard": true,
+   "verdict": "no",
+   "rows": 84,
+   "coverage": 0.053178546081314004,
+   "error": 0.5521660841012604,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 5213,
+    "nuncov": 168093
+   },
+   "answers_used": 10,
+   "sequences_judged": 19726
+  },
+  "random93_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.7063960026205912,
+   "hard": true,
+   "verdict": "no",
+   "rows": 95,
+   "coverage": 0.05535841022001419,
+   "error": 0.314000814000814,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 3086,
+    "nuncov": 167706
+   },
+   "answers_used": 10,
+   "sequences_judged": 19726
+  },
+  "random97_1": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.26351609023438644,
+   "hard": true,
+   "verdict": "no",
+   "rows": 60,
+   "coverage": 0.008465983980533305,
+   "error": 0.7511643379906853,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 1129,
+    "nuncov": 176031
+   },
+   "answers_used": 51,
+   "sequences_judged": 19726
+  },
+  "random97_2": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.43848944429776954,
+   "hard": true,
+   "verdict": "no",
+   "rows": 96,
+   "coverage": 0.02239571011749862,
+   "error": 0.5238933601609658,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2083,
+    "nuncov": 173558
+   },
+   "answers_used": 42,
+   "sequences_judged": 19726
+  }
+ },
+ "tables_only": {
+  "case101": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.7987373957094657,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "case103": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 88,
+   "coverage": 0.44814514402874944,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 97973
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case104": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case105": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.20011214555719906,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 10,
+   "sequences_judged": 19986
+  },
+  "case110": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.49431879296351705,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 55,
+   "coverage": 0.5565976094719884,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 78719
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case113": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.03404004369809643,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 30,
+   "sequences_judged": 19986
+  },
+  "case124": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.8816431497941662,
+   "hard": true,
+   "verdict": "no",
+   "rows": 81,
+   "coverage": 0.3403122782114975,
+   "error": 0.035784630153764665,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 2162,
+    "nuncov": 117117
+   },
+   "answers_used": 2,
+   "sequences_judged": 19726
+  },
+  "case30": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.6343233079072286,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 30,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 179874,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 2,
+   "sequences_judged": 19986
+  },
+  "case37": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.12606422856908114,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 8,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 167742,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 8,
+   "sequences_judged": 18638
+  },
+  "case44": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.22994221009709878,
+   "hard": true,
+   "verdict": "no",
+   "rows": 70,
+   "coverage": 0.7261763943807946,
+   "error": 0.001597877770107275,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 206,
+    "nuncov": 48613
+   },
+   "answers_used": 9,
+   "sequences_judged": 19726
+  },
+  "case45": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09311410327867249,
+   "hard": true,
+   "verdict": "complete",
+   "rows": 99,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 16,
+   "sequences_judged": 19726
+  },
+  "case49": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.27350464959371057,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 4,
+   "sequences_judged": 19726
+  },
+  "case55": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case63": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.23004488251342076,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 67,
+   "coverage": 0.7631495938806088,
+   "error": 0.0007897553234675425,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 107,
+    "nuncov": 42049
+   },
+   "answers_used": 9,
+   "sequences_judged": 19726
+  },
+  "case64": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case65": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case70": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case75": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case82": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09250295794342261,
+   "hard": true,
+   "verdict": "complete",
+   "rows": 99,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 16,
+   "sequences_judged": 19726
+  },
+  "case84": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case85": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case86": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.7271798331817693,
+   "hard": false,
+   "verdict": "complete",
+   "rows": 11,
+   "coverage": 1.0,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 0
+   },
+   "answers_used": 2,
+   "sequences_judged": 19726
+  },
+  "case93": {
+   "confident_share": 1.0,
+   "commonest_answer_share": 0.09197003921108471,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 89,
+   "coverage": 0.44794799869320806,
+   "error": 0.0,
+   "counts": {
+    "ndomain": 177534,
+    "nmiss": 0,
+    "nuncov": 98008
+   },
+   "answers_used": 11,
+   "sequences_judged": 19726
+  },
+  "case97": {
+   "confident_share": 0.9972425122473525,
+   "commonest_answer_share": 0.23028876795607198,
+   "hard": true,
+   "verdict": "partial",
+   "rows": 59,
+   "coverage": 0.985579448596072,
+   "error": 8.023566360624921e-05,
+   "counts": {
+    "ndomain": 177039,
+    "nmiss": 14,
+    "nuncov": 2553
+   },
+   "answers_used": 35,
+   "sequences_judged": 19726
+  }
+ }
+}

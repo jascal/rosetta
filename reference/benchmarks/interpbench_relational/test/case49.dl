@@ -1,0 +1,19 @@
+.decl query(i:number, p:number)
+.input query
+.decl cdecide(inst:number, out:number)
+// current token
+.decl f0(i:number, v:number)
+f0(I,V) :- query(I,P), tok(I,P,V).
+.decl table(v0:number, out:number)
+table(0,0).
+table(1,0).
+table(2,0).
+table(3,1).
+table(4,1).
+table(5,1).
+table(6,2).
+table(7,2).
+table(8,2).
+table(9,3).
+table(10,3).
+cdecide(I,T) :- f0(I,V0), table(V0,T).
