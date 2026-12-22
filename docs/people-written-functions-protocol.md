@@ -29,3 +29,11 @@ a language model, and most of them had also turned up in practice. Does the same
 
 **Round 1** uses the method of the last study *unchanged* (`py/recover_expressions.py` as merged in `5ed2542`), so nothing can have been fitted to this
 source. **Prediction:** 35% to 65% recovered.
+
+## Locked before round 1
+
+- All 250 functions were translated; each reproduces its 32 published examples. For 10, the published examples contradict or go beyond the one-line text, and
+  the examples were followed. 17 have inputs that neither settles; there the most literal reading was taken.
+- Filter: 250 functions: 56 trivial here, 30 repeated, 164 kept, 4 full batches.
+- Known before, batch 1: 686 earlier operations; 0 of 40 functions equal one of them (flags per model: `reference/benchmarks/people_written_functions/round1_known_before.json`).
+- SHA-256 of the translation: `57a96ed46dcc67f6c4d50d0f577cee6167238eb526bb4dead4728610a1dc0bdc`; of the shuffled list: `48b926de033b984027c8bd904fdf63e3ab04a752b239a3435f11e8f0d85f9109`. Both files are published once the study ends; opened batches with each round.
