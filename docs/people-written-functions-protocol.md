@@ -11,7 +11,7 @@ a language model, and most of them had also turned up in practice. Does the same
 ## From a list function to a test model
 
 - A separate agent translates every function literally. It adjusts nothing to make a function more suitable. The method's author sees none of
-  the functions until a batch is judged. The author, a language model, may have met this public collection in training, and could name none in advance.
+  the functions until a batch is judged. The author, a language model, may well have met this public collection in training, which weakens the blinding; it was not looked up for this study.
 - Input: 8 values from 0 to 9. The output list is cut to 8 values and filled up with 0; each value is replaced by its last digit.
 - A script (`prepare.py`) then drops functions that this setting makes trivial: each place's output follows from its own value at least 99.5% of
   the time, or the outputs equal those of an earlier function at least 99.5% of the time. The rest are shuffled by a fixed seed into batches of 40.
