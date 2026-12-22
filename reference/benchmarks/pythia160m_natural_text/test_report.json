@@ -1,0 +1,161 @@
+{
+ "split": "test",
+ "articles": 61,
+ "results": {
+  "12352_at_most_5_percent": {
+   "windows": 12352,
+   "target": "at_most_5_percent",
+   "support": 20,
+   "determinism": 0.95,
+   "rules": 844,
+   "validation_coverage": 0.02472130135205408,
+   "validation_disagreement": 0.044042728019720624,
+   "contexts": 282240,
+   "fired": 6539,
+   "mismatches": 285,
+   "coverage": 0.023168225623582766,
+   "coverage_95": [
+    0.02187620063524449,
+    0.02455168332152916
+   ],
+   "disagreement": 0.043584645970331855,
+   "disagreement_95": [
+    0.03616023413881492,
+    0.05128205128205128
+   ],
+   "verdict_sha256": "82bc8d070427a855d725e1c02a66c6b4600e037d3332447599dfe6047f2047c9"
+  },
+  "12352_at_most_1_percent": {
+   "windows": 12352,
+   "target": "at_most_1_percent",
+   "support": 50,
+   "determinism": 0.99,
+   "rules": 72,
+   "validation_coverage": 0.005996489859594384,
+   "validation_disagreement": 0.006097560975609756,
+   "contexts": 282240,
+   "fired": 1431,
+   "mismatches": 12,
+   "coverage": 0.00507015306122449,
+   "coverage_95": [
+    0.004607615326667306,
+    0.00556304242111273
+   ],
+   "disagreement": 0.008385744234800839,
+   "disagreement_95": [
+    0.003933730088440895,
+    0.01441333858522539
+   ],
+   "verdict_sha256": "cfd86f9ce2f04e93a16a45055306540166508b63615bfb4a2bfd2a2b7fa4416a"
+  },
+  "37056_at_most_5_percent": {
+   "windows": 37056,
+   "target": "at_most_5_percent",
+   "support": 10,
+   "determinism": 0.95,
+   "rules": 8762,
+   "validation_coverage": 0.033870417316692665,
+   "validation_disagreement": 0.04318100035984167,
+   "contexts": 282240,
+   "fired": 9394,
+   "mismatches": 448,
+   "coverage": 0.03328373015873016,
+   "coverage_95": [
+    0.03158459097064892,
+    0.03507804565817205
+   ],
+   "disagreement": 0.04769001490312966,
+   "disagreement_95": [
+    0.04089292708044672,
+    0.05542193994867826
+   ],
+   "verdict_sha256": "f3720af68b732879e0cb1895eb18e2daa1d4963f96197971643839a3fa3d52b4"
+  },
+  "37056_at_most_1_percent": {
+   "windows": 37056,
+   "target": "at_most_1_percent",
+   "support": 50,
+   "determinism": 0.99,
+   "rules": 275,
+   "validation_coverage": 0.008157826313052521,
+   "validation_disagreement": 0.006474103585657371,
+   "contexts": 282240,
+   "fired": 2091,
+   "mismatches": 21,
+   "coverage": 0.00740858843537415,
+   "coverage_95": [
+    0.006858362222405935,
+    0.008023337480784576
+   ],
+   "disagreement": 0.010043041606886656,
+   "disagreement_95": [
+    0.0058333052938537465,
+    0.014705882352941176
+   ],
+   "verdict_sha256": "a0e47157acc867c9fbdb20025fbacd8be955680b0aa53a8cd38e34260cc1d708"
+  },
+  "123520_at_most_5_percent": {
+   "windows": 123520,
+   "target": "at_most_5_percent",
+   "support": 20,
+   "determinism": 0.93,
+   "rules": 16280,
+   "validation_coverage": 0.0500682527301092,
+   "validation_disagreement": 0.04373580006491399,
+   "contexts": 282240,
+   "fired": 13660,
+   "mismatches": 632,
+   "coverage": 0.048398526077097506,
+   "coverage_95": [
+    0.04608694417615469,
+    0.050709364733487826
+   ],
+   "disagreement": 0.046266471449487555,
+   "disagreement_95": [
+    0.039185797660594816,
+    0.05338453656183831
+   ],
+   "verdict_sha256": "68478b59b54a1c6af41d65372bd2ab93dc55b4dc456c23f9c46d621a4a5417e5"
+  },
+  "123520_at_most_1_percent": {
+   "windows": 123520,
+   "target": "at_most_1_percent",
+   "support": 50,
+   "determinism": 0.99,
+   "rules": 1370,
+   "validation_coverage": 0.011960478419136765,
+   "validation_disagreement": 0.004076086956521739,
+   "contexts": 282240,
+   "fired": 3108,
+   "mismatches": 23,
+   "coverage": 0.011011904761904763,
+   "coverage_95": [
+    0.009996665566373903,
+    0.012090130931780333
+   ],
+   "disagreement": 0.0074002574002574005,
+   "disagreement_95": [
+    0.004232497113502803,
+    0.010997677266152993
+   ],
+   "verdict_sha256": "56569808b2c69ed4460d794526e617fc598f6e2554564128bae395badcdf8f01"
+  }
+ },
+ "old_300_window_rules": {
+  "contexts": 282240,
+  "fired": 77257,
+  "mismatches": 55525,
+  "coverage": 0.2737280328798186,
+  "coverage_95": [
+   0.2680089766425615,
+   0.2799163600390119
+  ],
+  "disagreement": 0.7187051011558823,
+  "disagreement_95": [
+   0.701510771174314,
+   0.7352780010035344
+  ],
+  "verdict_sha256": "22a11fdb305a387b172a44818d0782d332834068e081f973a51b167dadb485b7"
+ },
+ "decision": "recipe plateaus: stop adding n-gram rules"
+}
