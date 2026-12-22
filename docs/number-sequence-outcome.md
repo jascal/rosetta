@@ -41,6 +41,9 @@ All 59 are numbers in the right direction with **too small a step**: +1 instead 
 of 4 in all 27 misses at steps 4 and -4. Some are reasonable readings of the text: ` 20, 16, 12, 8, 4,` gives 2, which also
 continues 8, 4 by halving. The rest have no such excuse, for example ` 227, 229, 231, 233,` giving 234.
 
+A closer tally after the outcome was recorded: at even steps, 54 of the 55 mismatches add **exactly half the step**. Whether that
+holds on fresh formats has its own [criteria](half-step-prereg.md).
+
 ## How to read it
 
 - One unfitted rule describes most confident answers on a task where the answer is not in the context. The match is about

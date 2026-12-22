@@ -1,0 +1,10 @@
+// next = last + (last - previous) / 2. seq(i, previous, last) is derived from tokens; number(token, value) is the only table.
+// gap is the distance between number tokens: 1 plus the separator's length.
+.decl number(token:number, value:number)
+.input number
+.decl gap(g:number)
+.input gap
+.decl last(i:number, p:number)
+last(I,P) :- tok(I,Q,A), number(A,_), P = max R : { tok(I,R,B), number(B,_) }, Q = P.
+.decl cdecide(inst:number, out:number)
+cdecide(I,T) :- last(I,P), gap(G), tok(I,P,A), tok(I,P-G,B), number(A,X), number(B,Y), number(T,X+(X-Y)/2).
