@@ -1,0 +1,5 @@
+// Copy the token four places back: the successor of the current token's previous occurrence in a five-token cycle.
+.decl last(i:number, p:number)
+last(I,P) :- tok(I,_,_), P = max Q : { tok(I,Q,_) }.
+.decl cdecide(inst:number, out:number)
+cdecide(I,T) :- last(I,P), tok(I,P-4,T).
