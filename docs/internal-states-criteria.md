@@ -1,6 +1,6 @@
 # Do a model's internal states help recover its program? Criteria
 
-Written on 2026-12-22, before any test model was trained. **Not run yet.**
+Written on 2026-12-22, before any test model was trained. The study has since run: see the [outcome](internal-states-outcome.md).
 
 **Question.** Earlier studies found programs from a model's inputs and answers alone, up to three combined operations; [four and five mostly failed](generated-programs-outcome.md)
 (7 and 2 of 30). Do the model's internal states add anything that inputs and answers do not give?
