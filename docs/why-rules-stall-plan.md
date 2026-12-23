@@ -1,6 +1,6 @@
 # Why do rules for the language model stall near 73%? Plan
 
-Written on 2026-12-23, before any of these checks was run. **Diagnosis, not a test:** the 60 tasks of the [last study](language-model-states-outcome.md) are used
+Written on 2026-12-23, before any of these checks was run. See the [outcome](why-rules-stall-outcome.md). **Diagnosis, not a test:** the 60 tasks of the [last study](language-model-states-outcome.md) are used
 again, so nothing here can confirm a method. The search is the version guided by answers.
 After a trial of the first six planted chains (all found exactly) the sample sizes were cut to save time; nothing else had been run.
 
