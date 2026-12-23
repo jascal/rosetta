@@ -21,7 +21,8 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
 - **No language model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
 - **Looking inside the models has not yet been shown to beat looking at tokens and answers.** At five combined operations, a search
   [guided by a model's internal states](internal-states-outcome.md) recovers 17 of 30, against 3 with another model's states and 2 unguided. Guided by
-  the model's answers alone it recovers 14, too close to tell apart.
+  the model's answers alone it recovers 14, too close to tell apart. On a [real language model](language-model-states-outcome.md) (Qwen2.5-1.5B, 60 tasks), answers
+  were the better guide: states gave a closer rule on 2 tasks and a less close one on 15.
 
 ## What is `proved`
 
@@ -78,7 +79,7 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | Line | Restart if |
 |---|---|
 | n-gram rules on real text | a different kind of rule beats the 10x set's coverage on validation text at the same error |
-| Rules from inside the model | a method clearly beats the same search guided by answers alone, on a fully checkable task. [So far](internal-states-outcome.md): 17 against 14 of 30, not enough |
+| Rules from inside the model | a method clearly beats the same search guided by answers alone, on a fully checkable task. So far: [17 against 14 of 30](internal-states-outcome.md), not enough, and [worse than answers](language-model-states-outcome.md) on a language model. Needs a different way of using states, or a setting where answers say little |
 | Predicting mistakes | a new hypothesis is fixed in advance and tested on new formats; the present answers are now used up |
 | Sparse features, Jacobian lens | the conditions in their own documents are met |
 | A general method | one approach passes fixed criteria on two tasks that are not copying |
