@@ -1,7 +1,7 @@
 """Ask the language model more about test tasks already used. usage: question_model.py more|reorder TASKS.json OUT_DIR
 
-TASKS.json: the stored results.json. more: 20,000 new sequences for every fifth task (moreNN.npz). reorder: 400 of the unseen sequences of every task,
-with the same worked examples as shown and in two other orders (reorder.npz).
+TASKS.json: the stored results.json. more: 8,000 new sequences for every fifth task (moreNN.npz). reorder: 200 of the unseen sequences of every task,
+with the same worked examples in two other orders (reorder.npz).
 """
 import json
 from pathlib import Path
@@ -20,7 +20,7 @@ x, shown = rng.integers(0, V, (SEQUENCES, N)).astype(np.int8), rng.integers(0, V
 plain = lambda p: [tuple(q) for q in p]
 host, new = Answerer(), np.random.default_rng([20261223, 7])
 if what == "more":
-    fresh = new.integers(0, V, (20_000, N)).astype(np.int8)
+    fresh = new.integers(0, V, (8_000, N)).astype(np.int8)
     for i in range(0, 60, 5):
         if (out / f"more{i:02d}.npz").exists():
             continue
@@ -29,11 +29,11 @@ if what == "more":
         np.savez_compressed(out / f"more{i:02d}.npz", x=fresh, answer=answer, confidence=sure.astype(np.float16))
         print(i, f"{time.time() - begun:.0f}s", flush=True)
 else:
-    orders = [np.arange(SHOTS), new.permutation(SHOTS), new.permutation(SHOTS)]
-    answers = []
+    orders = [new.permutation(SHOTS), new.permutation(SHOTS)]
+    answers, stored = [], np.load(Path(sys.argv[2]).parent / "answers.npz")["answers"]
     for i in range(60):
         p = plain(kept[i]["program"])
         examples = list(zip(shown.tolist(), g.execute(p, shown).tolist()))
-        answers.append([host.ask([examples[j] for j in o], x[1600:2000])[0] for o in orders])
-        print(i, *(round(float((answers[-1][0] == a).mean()), 3) for a in answers[-1]), flush=True)
+        answers.append([host.ask([examples[j] for j in o], x[1600:1800])[0] for o in orders])
+        print(i, *(round(float((stored[i, 1600:1800] == a).mean()), 3) for a in answers[-1]), flush=True)
     np.savez_compressed(out / "reorder.npz", answers=np.array(answers), orders=np.array(orders))

@@ -1,7 +1,7 @@
 """Is the search, or the lack of any regularity, behind the stall? usage: diagnose_search.py planted|budget|learned OUT.json [TASK_DIR]
 
 planted: random chains, disturbed, against what the search finds. budget: the search with four times as many partial results carried (needs the task files).
-learned: a small network predicts the model's answers from the digits (needs moreNN.npz).
+learned: a small network predicts the model's answers from the digits (TASK_DIR has moreNN.npz).
 """
 import json
 from pathlib import Path
@@ -62,30 +62,32 @@ class Predictor(nn.Module):
 
 
 def learned():
-    """The last 1,000 sequences are held out; 10% of the rest (at most 1,000) decide when to stop."""
+    """Judged on the 800 sequences the rules were judged on. 10% of the others decide when to stop."""
+    past = np.load(old.ROOT / "reference/benchmarks/language_model_states/answers.npz")
     for i in range(0, 60, 5):
         z = np.load(Path(sys.argv[3]) / f"more{i:02d}.npz")
         x, y = (torch.from_numpy(z[k]).long().to(D) for k in ("x", "answer"))
-        r = {}
-        for size in (1_600, 6_400, 19_000):
+        ox, oy = (torch.from_numpy(a).long().to(D) for a in (past["x"], past["answers"][i]))
+        x, y, tx, ty, r = torch.cat([ox[:LEARN], x]), torch.cat([oy[:LEARN], y]), ox[LEARN:], oy[LEARN:], {}
+        for size, steps in ((1_600, 1000), (4_000, 2000), (9_600, 3000)):
             torch.manual_seed(0)
-            hold = min(size // 10, 1000)
-            fit, stop, m = slice(0, size - hold), slice(size - hold, size), Predictor().to(D)
-            opt, steps = torch.optim.AdamW(m.parameters(), 1e-3, weight_decay=.05), 4000
+            hold = size // 10
+            fit, m = size - hold, Predictor().to(D)
+            opt = torch.optim.AdamW(m.parameters(), 1e-3, weight_decay=.05)
             plan, best = torch.optim.lr_scheduler.OneCycleLR(opt, 1e-3, steps), (-1., 0.)
             for k in range(steps):
-                b = torch.randint(0, fit.stop, (256,), device=D)
+                b = torch.randint(0, fit, (256,), device=D)
                 with torch.autocast(D, torch.bfloat16):
                     loss = F.cross_entropy(m(x[b]).flatten(0, 1).float(), y[b].flatten())
                 opt.zero_grad()
                 loss.backward()
                 opt.step()
                 plan.step()
-                if k % 200 == 199:
+                if k % 100 == 99:
                     m.eval()
                     with torch.no_grad():
-                        hit = lambda s: float((m(x[s]).argmax(-1) == y[s]).float().mean())
-                        best = max(best, (hit(stop), hit(slice(19_000, 20_000))))
+                        hit = lambda a, b: float((m(a).argmax(-1) == b).float().mean())
+                        best = max(best, (hit(x[fit:size], y[fit:size]), hit(tx, ty)))
                     m.train()
             r[size] = best[1]
         yield f"{i:02d}", r
