@@ -1,6 +1,6 @@
 # What rosetta has established
 
-Written 2026-12-21. This is a summary; each linked document holds the evidence and limits. `proved` means a clean Datalog
+Written 2026-12-21, updated 2026-12-23. This is a summary; each linked document holds the evidence and limits. `proved` means a clean Datalog
 certificate over a stated finite domain. `empirical` is a measurement. `open` is neither.
 
 ## In short
@@ -19,7 +19,9 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
   17 of 32 and 24 of 35. The frozen method recovered 31 of 32 on an easy batch and 25 of 32 on a repeat, and none of 30 random-weight controls. Misses are mostly
   functions with three dependent steps or two joined results.
 - **No language model has been reduced to a small faithful program.** On ordinary text, the best rule set covers about 5%.
-- **Looking inside the models has not yet produced a better certified rule** than looking at tokens and answers.
+- **Looking inside the models has not yet been shown to beat looking at tokens and answers.** At five combined operations, a search
+  [guided by a model's internal states](internal-states-outcome.md) recovers 17 of 30, against 3 with another model's states and 2 unguided. Guided by
+  the model's answers alone it recovers 14, too close to tell apart.
 
 ## What is `proved`
 
@@ -76,16 +78,18 @@ questions. See [EXPERTS.md](../EXPERTS.md).
 | Line | Restart if |
 |---|---|
 | n-gram rules on real text | a different kind of rule beats the 10x set's coverage on validation text at the same error |
-| Rules from inside the model | a method finds a rule on a fully checkable task that token-only search misses |
+| Rules from inside the model | a method clearly beats the same search guided by answers alone, on a fully checkable task. [So far](internal-states-outcome.md): 17 against 14 of 30, not enough |
 | Predicting mistakes | a new hypothesis is fixed in advance and tested on new formats; the present answers are now used up |
 | Sparse features, Jacobian lens | the conditions in their own documents are met |
 | A general method | one approach passes fixed criteria on two tasks that are not copying |
 | Whole-model minimisation | it works first on a model built or trained to have a small known algorithm |
 
-**Progress on that last row:** five studies so far: [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
+**Progress on that last row:** six studies so far: [small](planted-algorithms-outcome.md) and [larger](relational-rules-outcome.md)
 vocabularies on public models, and [our own models](generated-programs-outcome.md) trained on generated programs. [Operations nobody
 listed](unlisted-operations-outcome.md) failed twice (0 of 29, 11 of 23), then passed (25 of 27), though most of that batch's operations
-resembled ones used in practice. [Functions written by people](people-written-functions-outcome.md) answered the overlap worry: 50 of 58 over the last two batches among
-functions with no exact match in earlier work. Open next: longer programs, where recovery collapsed at four operations.
+resembled ones used in practice. [Functions written by people](people-written-functions-outcome.md) reduce the overlap worry but do not settle it. The
+cleanest figure is the repeat batch: 25 of 32, and 21 of 28 among functions with no exact match in earlier work. Many are still close relatives of earlier ones, and
+the language was widened using opened batches of the same collection. [Longer programs](internal-states-outcome.md): with better guidance the search reaches five
+operations (17 of 30), except where a value table stands in the middle (0 of 8). That line of ever longer synthetic programs is finished.
 
 **Decided on 2026-12-21:** this comes before the earlier plan to move to [Qwen3.5-4B](qwen35-4b-migration.md), which is on hold.
