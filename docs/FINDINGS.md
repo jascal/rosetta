@@ -25,6 +25,8 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
   were the better guide: states gave a closer rule on 2 tasks and a less close one on 15.
 - **Short rules stall near 73% on that language model, and [the search is not the reason](why-rules-stall-outcome.md).** A small network predicts the model's answers far
   better (89% against 78% on 12 tasks), and the model agrees with itself on only 66% of answers once the worked examples are reordered.
+- **Small facts about single tokens do not add up to a decision.** On real text, a [pilot](additive-contributions-pilot.md) added the contributions of the last eight tokens, asked
+  from the model two or three tokens at a time: 24% and 32% agreement, against 44% when the model reads the eight together.
 
 ## What is `proved`
 
