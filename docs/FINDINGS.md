@@ -23,6 +23,8 @@ certificate over a stated finite domain. `empirical` is a measurement. `open` is
   [guided by a model's internal states](internal-states-outcome.md) recovers 17 of 30, against 3 with another model's states and 2 unguided. Guided by
   the model's answers alone it recovers 14, too close to tell apart. On a [real language model](language-model-states-outcome.md) (Qwen2.5-1.5B, 60 tasks), answers
   were the better guide: states gave a closer rule on 2 tasks and a less close one on 15.
+- **Short rules stall near 73% on that language model, and [the search is not the reason](why-rules-stall-outcome.md).** A small network predicts the model's answers far
+  better (89% against 78% on 12 tasks), and the model agrees with itself on only 66% of answers once the worked examples are reordered.
 
 ## What is `proved`
 
