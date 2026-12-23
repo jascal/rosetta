@@ -1,6 +1,6 @@
 # Does looking inside a language model find a closer rule than its answers do? Criteria
 
-Written on 2026-12-23, before any test task was collected. **Not run yet.**
+Written on 2026-12-23, before any test task was collected. The study has since run: see the [outcome](language-model-states-outcome.md).
 
 **Question.** In the [previous study](internal-states-outcome.md), on small models of our own, a search guided by internal states did about as well as one guided by
 answers alone (17 and 14 of 30). Is that different for a real language model?
